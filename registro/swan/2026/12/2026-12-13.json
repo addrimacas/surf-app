@@ -1,0 +1,6427 @@
+{
+ "fecha": "2026-12-13",
+ "fuente": "https://ihthredds.ihcantabria.com/thredds · meteogaliciaswan/Galicia/Galicia_2026121200.nc",
+ "motor": "v2.3.0",
+ "playas": [
+  {
+   "nombre": "Patos",
+   "punto": {
+    "lat": 42.1566,
+    "lon": -8.827,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.88,
+     "salitre": 0.23,
+     "swan": 0.7
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.9,
+     "salitre": 0.25,
+     "swan": 0.716
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.9,
+     "salitre": 0.259,
+     "swan": 0.732
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.92,
+     "salitre": 0.276,
+     "swan": 0.748
+    },
+    {
+     "t": 1797156000,
+     "offshore": 0.94,
+     "salitre": 0.271,
+     "swan": 0.765
+    },
+    {
+     "t": 1797159600,
+     "offshore": 0.96,
+     "salitre": 0.26,
+     "swan": 0.782
+    },
+    {
+     "t": 1797163200,
+     "offshore": 0.98,
+     "salitre": 0.281,
+     "swan": 0.8
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1,
+     "salitre": 0.287,
+     "swan": 0.816
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.02,
+     "salitre": 0.292,
+     "swan": 0.831
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.04,
+     "salitre": 0.297,
+     "swan": 0.843
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.06,
+     "salitre": 0.302,
+     "swan": 0.853
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.1,
+     "salitre": 0.307,
+     "swan": 0.862
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.12,
+     "salitre": 0.312,
+     "swan": 0.869
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.12,
+     "salitre": 0.317,
+     "swan": 0.873
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.14,
+     "salitre": 0.319,
+     "swan": 0.876
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.14,
+     "salitre": 0.325,
+     "swan": 0.876
+    }
+   ],
+   "ratioSwanSalitre": 2.826
+  },
+  {
+   "nombre": "Prado",
+   "punto": {
+    "lat": 42.16,
+    "lon": -8.8234,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.88,
+     "salitre": 0.196,
+     "swan": 0.65
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.9,
+     "salitre": 0.215,
+     "swan": 0.658
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.9,
+     "salitre": 0.227,
+     "swan": 0.663
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.92,
+     "salitre": 0.243,
+     "swan": 0.665
+    },
+    {
+     "t": 1797156000,
+     "offshore": 0.94,
+     "salitre": 0.215,
+     "swan": 0.67
+    },
+    {
+     "t": 1797159600,
+     "offshore": 0.96,
+     "salitre": 0.213,
+     "swan": 0.679
+    },
+    {
+     "t": 1797163200,
+     "offshore": 0.98,
+     "salitre": 0.232,
+     "swan": 0.692
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1,
+     "salitre": 0.237,
+     "swan": 0.707
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.02,
+     "salitre": 0.242,
+     "swan": 0.724
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.04,
+     "salitre": 0.246,
+     "swan": 0.741
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.06,
+     "salitre": 0.251,
+     "swan": 0.756
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.1,
+     "salitre": 0.255,
+     "swan": 0.768
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.12,
+     "salitre": 0.259,
+     "swan": 0.775
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.12,
+     "salitre": 0.264,
+     "swan": 0.777
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.14,
+     "salitre": 0.264,
+     "swan": 0.773
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.14,
+     "salitre": 0.269,
+     "swan": 0.768
+    }
+   ],
+   "ratioSwanSalitre": 2.992
+  },
+  {
+   "nombre": "Vao",
+   "punto": {
+    "lat": 42.1964,
+    "lon": -8.7998,
+    "km": 0.6
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.9,
+     "salitre": 0.151,
+     "swan": 0.909
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.92,
+     "salitre": 0.149,
+     "swan": 0.938
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.92,
+     "salitre": 0.156,
+     "swan": 0.96
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.94,
+     "salitre": 0.145,
+     "swan": 0.933
+    },
+    {
+     "t": 1797156000,
+     "offshore": 0.96,
+     "salitre": 0.135,
+     "swan": 0.883
+    },
+    {
+     "t": 1797159600,
+     "offshore": 0.96,
+     "salitre": 0.143,
+     "swan": 0.844
+    },
+    {
+     "t": 1797163200,
+     "offshore": 0.98,
+     "salitre": 0.156,
+     "swan": 0.848
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1,
+     "salitre": 0.161,
+     "swan": 0.905
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.04,
+     "salitre": 0.167,
+     "swan": 0.984
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.06,
+     "salitre": 0.167,
+     "swan": 1.056
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.08,
+     "salitre": 0.169,
+     "swan": 1.098
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.12,
+     "salitre": 0.175,
+     "swan": 1.115
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.14,
+     "salitre": 0.178,
+     "swan": 1.122
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.14,
+     "salitre": 0.181,
+     "swan": 1.119
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.16,
+     "salitre": 0.182,
+     "swan": 1.091
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.16,
+     "salitre": 0.185,
+     "swan": 1.033
+    }
+   ],
+   "ratioSwanSalitre": 6.182
+  },
+  {
+   "nombre": "Samil",
+   "punto": {
+    "lat": 42.2075,
+    "lon": -8.7808,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.88,
+     "salitre": 0.138,
+     "swan": 0.502
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.9,
+     "salitre": 0.151,
+     "swan": 0.509
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.9,
+     "salitre": 0.16,
+     "swan": 0.513
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.92,
+     "salitre": 0.174,
+     "swan": 0.515
+    },
+    {
+     "t": 1797156000,
+     "offshore": 0.94,
+     "salitre": 0.176,
+     "swan": 0.518
+    },
+    {
+     "t": 1797159600,
+     "offshore": 0.96,
+     "salitre": 0.18,
+     "swan": 0.525
+    },
+    {
+     "t": 1797163200,
+     "offshore": 0.98,
+     "salitre": 0.193,
+     "swan": 0.536
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1,
+     "salitre": 0.197,
+     "swan": 0.549
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.02,
+     "salitre": 0.201,
+     "swan": 0.565
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.04,
+     "salitre": 0.205,
+     "swan": 0.582
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.06,
+     "salitre": 0.209,
+     "swan": 0.598
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.1,
+     "salitre": 0.212,
+     "swan": 0.607
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.12,
+     "salitre": 0.215,
+     "swan": 0.611
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.12,
+     "salitre": 0.219,
+     "swan": 0.611
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.14,
+     "salitre": 0.219,
+     "swan": 0.606
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.14,
+     "salitre": 0.222,
+     "swan": 0.599
+    }
+   ],
+   "ratioSwanSalitre": 2.861
+  },
+  {
+   "nombre": "Nerga",
+   "punto": {
+    "lat": 42.2555,
+    "lon": -8.8391,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.9,
+     "salitre": 0.093,
+     "swan": 0.465
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.92,
+     "salitre": 0.093,
+     "swan": 0.479
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.92,
+     "salitre": 0.103,
+     "swan": 0.496
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.94,
+     "salitre": 0.105,
+     "swan": 0.513
+    },
+    {
+     "t": 1797156000,
+     "offshore": 0.96,
+     "salitre": 0.063,
+     "swan": 0.529
+    },
+    {
+     "t": 1797159600,
+     "offshore": 0.96,
+     "salitre": 0.052,
+     "swan": 0.544
+    },
+    {
+     "t": 1797163200,
+     "offshore": 0.98,
+     "salitre": 0.06,
+     "swan": 0.555
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1,
+     "salitre": 0.065,
+     "swan": 0.563
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.04,
+     "salitre": 0.067,
+     "swan": 0.566
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.06,
+     "salitre": 0.069,
+     "swan": 0.566
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.08,
+     "salitre": 0.07,
+     "swan": 0.565
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.12,
+     "salitre": 0.071,
+     "swan": 0.564
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.14,
+     "salitre": 0.071,
+     "swan": 0.564
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.14,
+     "salitre": 0.072,
+     "swan": 0.568
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.16,
+     "salitre": 0.07,
+     "swan": 0.572
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.16,
+     "salitre": 0.071,
+     "swan": 0.577
+    }
+   ],
+   "ratioSwanSalitre": 8.127
+  },
+  {
+   "nombre": "Melide",
+   "punto": {
+    "lat": 42.2514,
+    "lon": -8.8709,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.86,
+     "salitre": 0.36,
+     "swan": 1.02
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.88,
+     "salitre": 0.37,
+     "swan": 1.037
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.88,
+     "salitre": 0.365,
+     "swan": 1.058
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.9,
+     "salitre": 0.363,
+     "swan": 1.084
+    },
+    {
+     "t": 1797156000,
+     "offshore": 0.92,
+     "salitre": 0.378,
+     "swan": 1.112
+    },
+    {
+     "t": 1797159600,
+     "offshore": 0.96,
+     "salitre": 0.396,
+     "swan": 1.141
+    },
+    {
+     "t": 1797163200,
+     "offshore": 0.98,
+     "salitre": 0.412,
+     "swan": 1.165
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1,
+     "salitre": 0.417,
+     "swan": 1.182
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.02,
+     "salitre": 0.432,
+     "swan": 1.195
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.04,
+     "salitre": 0.444,
+     "swan": 1.206
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.06,
+     "salitre": 0.454,
+     "swan": 1.215
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.08,
+     "salitre": 0.466,
+     "swan": 1.224
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.1,
+     "salitre": 0.476,
+     "swan": 1.233
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.1,
+     "salitre": 0.489,
+     "swan": 1.24
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.12,
+     "salitre": 0.488,
+     "swan": 1.245
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.12,
+     "salitre": 0.501,
+     "swan": 1.247
+    }
+   ],
+   "ratioSwanSalitre": 2.803
+  },
+  {
+   "nombre": "Caneliñas",
+   "punto": {
+    "lat": 42.3893,
+    "lon": -8.8281,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.88,
+     "salitre": 0.008,
+     "swan": 0.481
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.9,
+     "salitre": 0.007,
+     "swan": 0.493
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.9,
+     "salitre": 0.008,
+     "swan": 0.506
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.92,
+     "salitre": 0.009,
+     "swan": 0.52
+    },
+    {
+     "t": 1797156000,
+     "offshore": 0.94,
+     "salitre": 0.022,
+     "swan": 0.533
+    },
+    {
+     "t": 1797159600,
+     "offshore": 0.96,
+     "salitre": 0.038,
+     "swan": 0.547
+    },
+    {
+     "t": 1797163200,
+     "offshore": 0.98,
+     "salitre": 0.022,
+     "swan": 0.557
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1,
+     "salitre": 0.022,
+     "swan": 0.567
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.02,
+     "salitre": 0.023,
+     "swan": 0.573
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.04,
+     "salitre": 0.023,
+     "swan": 0.577
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.06,
+     "salitre": 0.023,
+     "swan": 0.578
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.1,
+     "salitre": 0.023,
+     "swan": 0.579
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.12,
+     "salitre": 0.023,
+     "swan": 0.578
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.12,
+     "salitre": 0.022,
+     "swan": 0.578
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.14,
+     "salitre": 0.022,
+     "swan": 0.58
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.14,
+     "salitre": 0.022,
+     "swan": 0.582
+    }
+   ],
+   "ratioSwanSalitre": null
+  },
+  {
+   "nombre": "Canelas",
+   "punto": {
+    "lat": 42.3826,
+    "lon": -8.8403,
+    "km": 1
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.86,
+     "salitre": 0.022,
+     "swan": 0.579
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.88,
+     "salitre": 0.034,
+     "swan": 0.588
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.88,
+     "salitre": 0.054,
+     "swan": 0.598
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.9,
+     "salitre": 0.071,
+     "swan": 0.61
+    },
+    {
+     "t": 1797156000,
+     "offshore": 0.92,
+     "salitre": 0.066,
+     "swan": 0.622
+    },
+    {
+     "t": 1797159600,
+     "offshore": 0.96,
+     "salitre": 0.064,
+     "swan": 0.635
+    },
+    {
+     "t": 1797163200,
+     "offshore": 0.98,
+     "salitre": 0.048,
+     "swan": 0.648
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1,
+     "salitre": 0.049,
+     "swan": 0.66
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.02,
+     "salitre": 0.053,
+     "swan": 0.671
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.04,
+     "salitre": 0.052,
+     "swan": 0.68
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.06,
+     "salitre": 0.052,
+     "swan": 0.688
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.08,
+     "salitre": 0.057,
+     "swan": 0.697
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.1,
+     "salitre": 0.057,
+     "swan": 0.695
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.1,
+     "salitre": 0.057,
+     "swan": 0.697
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.12,
+     "salitre": 0.052,
+     "swan": 0.697
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.12,
+     "salitre": 0.052,
+     "swan": 0.696
+    }
+   ],
+   "ratioSwanSalitre": 12.228
+  },
+  {
+   "nombre": "Montalvo",
+   "punto": {
+    "lat": 42.3952,
+    "lon": -8.8515,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.92,
+     "salitre": 0.25,
+     "swan": 0.69
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.94,
+     "salitre": 0.255,
+     "swan": 0.706
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.94,
+     "salitre": 0.255,
+     "swan": 0.724
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.96,
+     "salitre": 0.263,
+     "swan": 0.743
+    },
+    {
+     "t": 1797156000,
+     "offshore": 0.98,
+     "salitre": 0.271,
+     "swan": 0.761
+    },
+    {
+     "t": 1797159600,
+     "offshore": 1,
+     "salitre": 0.278,
+     "swan": 0.78
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1.02,
+     "salitre": 0.29,
+     "swan": 0.795
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.04,
+     "salitre": 0.294,
+     "swan": 0.808
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.08,
+     "salitre": 0.3,
+     "swan": 0.816
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.1,
+     "salitre": 0.307,
+     "swan": 0.822
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.12,
+     "salitre": 0.314,
+     "swan": 0.827
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.14,
+     "salitre": 0.326,
+     "swan": 0.831
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.16,
+     "salitre": 0.333,
+     "swan": 0.835
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.16,
+     "salitre": 0.334,
+     "swan": 0.839
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.18,
+     "salitre": 0.342,
+     "swan": 0.843
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.18,
+     "salitre": 0.343,
+     "swan": 0.845
+    }
+   ],
+   "ratioSwanSalitre": 2.741
+  },
+  {
+   "nombre": "Foxos",
+   "punto": {
+    "lat": 42.425,
+    "lon": -8.8777,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.9,
+     "salitre": 0.27,
+     "swan": 0.77
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.92,
+     "salitre": 0.285,
+     "swan": 0.793
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.94,
+     "salitre": 0.283,
+     "swan": 0.819
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.96,
+     "salitre": 0.29,
+     "swan": 0.847
+    },
+    {
+     "t": 1797156000,
+     "offshore": 0.98,
+     "salitre": 0.303,
+     "swan": 0.867
+    },
+    {
+     "t": 1797159600,
+     "offshore": 1,
+     "salitre": 0.259,
+     "swan": 0.864
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1.02,
+     "salitre": 0.254,
+     "swan": 0.872
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.04,
+     "salitre": 0.257,
+     "swan": 0.902
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.08,
+     "salitre": 0.264,
+     "swan": 0.926
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.1,
+     "salitre": 0.264,
+     "swan": 0.932
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.12,
+     "salitre": 0.268,
+     "swan": 0.932
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.12,
+     "salitre": 0.274,
+     "swan": 0.934
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.14,
+     "salitre": 0.269,
+     "swan": 0.942
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.14,
+     "salitre": 0.275,
+     "swan": 0.954
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.16,
+     "salitre": 0.278,
+     "swan": 0.968
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.16,
+     "salitre": 0.285,
+     "swan": 0.976
+    }
+   ],
+   "ratioSwanSalitre": 3.433
+  },
+  {
+   "nombre": "Lanzada",
+   "punto": {
+    "lat": 42.4392,
+    "lon": -8.8758,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.9,
+     "salitre": 0.28,
+     "swan": 0.546
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.92,
+     "salitre": 0.287,
+     "swan": 0.556
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.94,
+     "salitre": 0.289,
+     "swan": 0.566
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.96,
+     "salitre": 0.296,
+     "swan": 0.578
+    },
+    {
+     "t": 1797156000,
+     "offshore": 0.98,
+     "salitre": 0.33,
+     "swan": 0.589
+    },
+    {
+     "t": 1797159600,
+     "offshore": 1,
+     "salitre": 0.298,
+     "swan": 0.6
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1.02,
+     "salitre": 0.31,
+     "swan": 0.608
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.04,
+     "salitre": 0.312,
+     "swan": 0.616
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.08,
+     "salitre": 0.32,
+     "swan": 0.623
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.1,
+     "salitre": 0.32,
+     "swan": 0.629
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.12,
+     "salitre": 0.326,
+     "swan": 0.635
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.12,
+     "salitre": 0.333,
+     "swan": 0.64
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.14,
+     "salitre": 0.308,
+     "swan": 0.645
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.14,
+     "salitre": 0.315,
+     "swan": 0.65
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.16,
+     "salitre": 0.318,
+     "swan": 0.651
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.16,
+     "salitre": 0.324,
+     "swan": 0.652
+    }
+   ],
+   "ratioSwanSalitre": 1.961
+  },
+  {
+   "nombre": "Vilar",
+   "punto": {
+    "lat": 42.5518,
+    "lon": -9.0333,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.94,
+     "salitre": 0.257,
+     "swan": 0.774
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.96,
+     "salitre": 0.242,
+     "swan": 0.794
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.96,
+     "salitre": 0.233,
+     "swan": 0.815
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.98,
+     "salitre": 0.261,
+     "swan": 0.836
+    },
+    {
+     "t": 1797156000,
+     "offshore": 1,
+     "salitre": 0.296,
+     "swan": 0.86
+    },
+    {
+     "t": 1797159600,
+     "offshore": 1.04,
+     "salitre": 0.317,
+     "swan": 0.883
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1.06,
+     "salitre": 0.321,
+     "swan": 0.904
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.08,
+     "salitre": 0.328,
+     "swan": 0.921
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.12,
+     "salitre": 0.33,
+     "swan": 0.934
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.14,
+     "salitre": 0.334,
+     "swan": 0.945
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.16,
+     "salitre": 0.338,
+     "swan": 0.954
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.16,
+     "salitre": 0.349,
+     "swan": 0.962
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.18,
+     "salitre": 0.355,
+     "swan": 0.968
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.18,
+     "salitre": 0.355,
+     "swan": 0.972
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.2,
+     "salitre": 0.368,
+     "swan": 0.973
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.2,
+     "salitre": 0.368,
+     "swan": 0.972
+    }
+   ],
+   "ratioSwanSalitre": 2.822
+  },
+  {
+   "nombre": "Ladeira",
+   "punto": {
+    "lat": 42.5755,
+    "lon": -9.0604,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 1.02,
+     "salitre": 0.023,
+     "swan": 0.638
+    },
+    {
+     "t": 1797145200,
+     "offshore": 1.04,
+     "salitre": 0.02,
+     "swan": 0.662
+    },
+    {
+     "t": 1797148800,
+     "offshore": 1.04,
+     "salitre": 0.012,
+     "swan": 0.692
+    },
+    {
+     "t": 1797152400,
+     "offshore": 1.06,
+     "salitre": 0.014,
+     "swan": 0.725
+    },
+    {
+     "t": 1797156000,
+     "offshore": 1.08,
+     "salitre": 0.014,
+     "swan": 0.756
+    },
+    {
+     "t": 1797159600,
+     "offshore": 1.12,
+     "salitre": 0.015,
+     "swan": 0.783
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1.14,
+     "salitre": 0.022,
+     "swan": 0.799
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.16,
+     "salitre": 0.023,
+     "swan": 0.803
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.18,
+     "salitre": 0.087,
+     "swan": 0.796
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.2,
+     "salitre": 0.083,
+     "swan": 0.782
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.22,
+     "salitre": 0.083,
+     "swan": 0.768
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.24,
+     "salitre": 0.083,
+     "swan": 0.758
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.26,
+     "salitre": 0.082,
+     "swan": 0.754
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.26,
+     "salitre": 0.082,
+     "swan": 0.759
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.28,
+     "salitre": 0.082,
+     "swan": 0.768
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.28,
+     "salitre": 0.082,
+     "swan": 0.78
+    }
+   ],
+   "ratioSwanSalitre": 9.256
+  },
+  {
+   "nombre": "Balieiros",
+   "punto": {
+    "lat": 42.5821,
+    "lon": -9.0853,
+    "km": 0.6
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.94,
+     "salitre": 0.539,
+     "swan": 1.237
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.96,
+     "salitre": 0.578,
+     "swan": 1.272
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.96,
+     "salitre": 0.616,
+     "swan": 1.309
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.98,
+     "salitre": 0.662,
+     "swan": 1.345
+    },
+    {
+     "t": 1797156000,
+     "offshore": 1,
+     "salitre": 0.703,
+     "swan": 1.382
+    },
+    {
+     "t": 1797159600,
+     "offshore": 1.04,
+     "salitre": 0.703,
+     "swan": 1.418
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1.06,
+     "salitre": 0.72,
+     "swan": 1.448
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.08,
+     "salitre": 0.747,
+     "swan": 1.471
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.12,
+     "salitre": 0.76,
+     "swan": 1.487
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.14,
+     "salitre": 0.787,
+     "swan": 1.497
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.16,
+     "salitre": 0.8,
+     "swan": 1.503
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.16,
+     "salitre": 0.801,
+     "swan": 1.507
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.18,
+     "salitre": 0.815,
+     "swan": 1.509
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.18,
+     "salitre": 0.815,
+     "swan": 1.509
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.2,
+     "salitre": 0.829,
+     "swan": 1.508
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.2,
+     "salitre": 0.829,
+     "swan": 1.503
+    }
+   ],
+   "ratioSwanSalitre": 1.966
+  },
+  {
+   "nombre": "Seráns",
+   "punto": {
+    "lat": 42.6033,
+    "lon": -9.0657,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.94,
+     "salitre": 0.471,
+     "swan": 1.042
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.96,
+     "salitre": 0.512,
+     "swan": 1.069
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.96,
+     "salitre": 0.547,
+     "swan": 1.094
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.98,
+     "salitre": 0.587,
+     "swan": 1.117
+    },
+    {
+     "t": 1797156000,
+     "offshore": 1,
+     "salitre": 0.621,
+     "swan": 1.142
+    },
+    {
+     "t": 1797159600,
+     "offshore": 1.04,
+     "salitre": 0.632,
+     "swan": 1.168
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1.06,
+     "salitre": 0.644,
+     "swan": 1.193
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.08,
+     "salitre": 0.668,
+     "swan": 1.217
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.12,
+     "salitre": 0.681,
+     "swan": 1.237
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.14,
+     "salitre": 0.705,
+     "swan": 1.253
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.16,
+     "salitre": 0.717,
+     "swan": 1.265
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.16,
+     "salitre": 0.721,
+     "swan": 1.274
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.18,
+     "salitre": 0.734,
+     "swan": 1.279
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.18,
+     "salitre": 0.735,
+     "swan": 1.28
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.2,
+     "salitre": 0.75,
+     "swan": 1.278
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.2,
+     "salitre": 0.751,
+     "swan": 1.273
+    }
+   ],
+   "ratioSwanSalitre": 1.822
+  },
+  {
+   "nombre": "Furnas",
+   "punto": {
+    "lat": 42.6397,
+    "lon": -9.0428,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.94,
+     "salitre": 0.419,
+     "swan": 1.008
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.96,
+     "salitre": 0.45,
+     "swan": 1.034
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.96,
+     "salitre": 0.475,
+     "swan": 1.054
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.98,
+     "salitre": 0.511,
+     "swan": 1.072
+    },
+    {
+     "t": 1797156000,
+     "offshore": 1,
+     "salitre": 0.545,
+     "swan": 1.091
+    },
+    {
+     "t": 1797159600,
+     "offshore": 1.04,
+     "salitre": 0.553,
+     "swan": 1.111
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1.06,
+     "salitre": 0.564,
+     "swan": 1.131
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.08,
+     "salitre": 0.585,
+     "swan": 1.15
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.12,
+     "salitre": 0.595,
+     "swan": 1.17
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.14,
+     "salitre": 0.616,
+     "swan": 1.188
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.16,
+     "salitre": 0.626,
+     "swan": 1.204
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.16,
+     "salitre": 0.627,
+     "swan": 1.217
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.18,
+     "salitre": 0.639,
+     "swan": 1.225
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.18,
+     "salitre": 0.64,
+     "swan": 1.229
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.2,
+     "salitre": 0.653,
+     "swan": 1.228
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.2,
+     "salitre": 0.654,
+     "swan": 1.222
+    }
+   ],
+   "ratioSwanSalitre": 1.966
+  },
+  {
+   "nombre": "Río Sieira",
+   "punto": {
+    "lat": 42.6468,
+    "lon": -9.0401,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.94,
+     "salitre": 0.401,
+     "swan": 1.023
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.96,
+     "salitre": 0.426,
+     "swan": 1.053
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.96,
+     "salitre": 0.46,
+     "swan": 1.083
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.98,
+     "salitre": 0.509,
+     "swan": 1.116
+    },
+    {
+     "t": 1797156000,
+     "offshore": 1,
+     "salitre": 0.542,
+     "swan": 1.151
+    },
+    {
+     "t": 1797159600,
+     "offshore": 1.04,
+     "salitre": 0.548,
+     "swan": 1.183
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1.06,
+     "salitre": 0.563,
+     "swan": 1.209
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.08,
+     "salitre": 0.586,
+     "swan": 1.228
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.12,
+     "salitre": 0.598,
+     "swan": 1.24
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.14,
+     "salitre": 0.62,
+     "swan": 1.248
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.16,
+     "salitre": 0.632,
+     "swan": 1.255
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.16,
+     "salitre": 0.634,
+     "swan": 1.261
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.18,
+     "salitre": 0.645,
+     "swan": 1.268
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.18,
+     "salitre": 0.646,
+     "swan": 1.275
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.2,
+     "salitre": 0.657,
+     "swan": 1.28
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.2,
+     "salitre": 0.657,
+     "swan": 1.283
+    }
+   ],
+   "ratioSwanSalitre": 2.096
+  },
+  {
+   "nombre": "Queiruga",
+   "punto": {
+    "lat": 42.6757,
+    "lon": -9.0345,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.94,
+     "salitre": 0.375,
+     "swan": 0.966
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.96,
+     "salitre": 0.384,
+     "swan": 0.993
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.96,
+     "salitre": 0.408,
+     "swan": 1.016
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.98,
+     "salitre": 0.449,
+     "swan": 1.041
+    },
+    {
+     "t": 1797156000,
+     "offshore": 1,
+     "salitre": 0.483,
+     "swan": 1.067
+    },
+    {
+     "t": 1797159600,
+     "offshore": 1.04,
+     "salitre": 0.494,
+     "swan": 1.093
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1.06,
+     "salitre": 0.498,
+     "swan": 1.114
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.08,
+     "salitre": 0.516,
+     "swan": 1.132
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.12,
+     "salitre": 0.526,
+     "swan": 1.148
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.14,
+     "salitre": 0.545,
+     "swan": 1.161
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.16,
+     "salitre": 0.554,
+     "swan": 1.173
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.16,
+     "salitre": 0.558,
+     "swan": 1.183
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.18,
+     "salitre": 0.569,
+     "swan": 1.191
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.18,
+     "salitre": 0.571,
+     "swan": 1.197
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.2,
+     "salitre": 0.583,
+     "swan": 1.199
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.2,
+     "salitre": 0.585,
+     "swan": 1.198
+    }
+   ],
+   "ratioSwanSalitre": 2.194
+  },
+  {
+   "nombre": "Baroña",
+   "punto": {
+    "lat": 42.6905,
+    "lon": -9.0313,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.9,
+     "salitre": 0.447,
+     "swan": 1.082
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.92,
+     "salitre": 0.476,
+     "swan": 1.112
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.92,
+     "salitre": 0.509,
+     "swan": 1.142
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.94,
+     "salitre": 0.595,
+     "swan": 1.172
+    },
+    {
+     "t": 1797156000,
+     "offshore": 0.96,
+     "salitre": 0.595,
+     "swan": 1.202
+    },
+    {
+     "t": 1797159600,
+     "offshore": 1,
+     "salitre": 0.623,
+     "swan": 1.23
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1.02,
+     "salitre": 0.625,
+     "swan": 1.253
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.04,
+     "salitre": 0.639,
+     "swan": 1.272
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.08,
+     "salitre": 0.669,
+     "swan": 1.289
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.1,
+     "salitre": 0.683,
+     "swan": 1.304
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.12,
+     "salitre": 0.692,
+     "swan": 1.317
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.12,
+     "salitre": 0.699,
+     "swan": 1.328
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.14,
+     "salitre": 0.706,
+     "swan": 1.337
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.14,
+     "salitre": 0.708,
+     "swan": 1.343
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.16,
+     "salitre": 0.721,
+     "swan": 1.345
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.16,
+     "salitre": 0.724,
+     "swan": 1.342
+    }
+   ],
+   "ratioSwanSalitre": 1.97
+  },
+  {
+   "nombre": "Fonforrón",
+   "punto": {
+    "lat": 42.7171,
+    "lon": -9.0117,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.9,
+     "salitre": 0.433,
+     "swan": 0.655
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.92,
+     "salitre": 0.474,
+     "swan": 0.674
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.92,
+     "salitre": 0.522,
+     "swan": 0.686
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.94,
+     "salitre": 0.585,
+     "swan": 0.698
+    },
+    {
+     "t": 1797156000,
+     "offshore": 0.96,
+     "salitre": 0.626,
+     "swan": 0.71
+    },
+    {
+     "t": 1797159600,
+     "offshore": 1,
+     "salitre": 0.641,
+     "swan": 0.72
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1.02,
+     "salitre": 0.639,
+     "swan": 0.726
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.04,
+     "salitre": 0.657,
+     "swan": 0.733
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.08,
+     "salitre": 0.689,
+     "swan": 0.742
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.1,
+     "salitre": 0.689,
+     "swan": 0.751
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.12,
+     "salitre": 0.676,
+     "swan": 0.761
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.12,
+     "salitre": 0.663,
+     "swan": 0.77
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.14,
+     "salitre": 0.652,
+     "swan": 0.777
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.14,
+     "salitre": 0.651,
+     "swan": 0.782
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.16,
+     "salitre": 0.663,
+     "swan": 0.783
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.16,
+     "salitre": 0.66,
+     "swan": 0.782
+    }
+   ],
+   "ratioSwanSalitre": 1.181
+  },
+  {
+   "nombre": "Aguieira",
+   "punto": {
+    "lat": 42.7352,
+    "lon": -8.9981,
+    "km": 2
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.9,
+     "salitre": 0.072,
+     "swan": 0.52
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.92,
+     "salitre": 0.072,
+     "swan": 0.537
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.92,
+     "salitre": 0.074,
+     "swan": 0.55
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.94,
+     "salitre": 0.085,
+     "swan": 0.563
+    },
+    {
+     "t": 1797156000,
+     "offshore": 0.96,
+     "salitre": 0.093,
+     "swan": 0.576
+    },
+    {
+     "t": 1797159600,
+     "offshore": 1,
+     "salitre": 0.107,
+     "swan": 0.586
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1.02,
+     "salitre": 0.092,
+     "swan": 0.592
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.04,
+     "salitre": 0.094,
+     "swan": 0.596
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.08,
+     "salitre": 0.099,
+     "swan": 0.599
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.1,
+     "salitre": 0.1,
+     "swan": 0.603
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.12,
+     "salitre": 0.103,
+     "swan": 0.607
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.12,
+     "salitre": 0.109,
+     "swan": 0.613
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.14,
+     "salitre": 0.118,
+     "swan": 0.618
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.14,
+     "salitre": 0.117,
+     "swan": 0.622
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.16,
+     "salitre": 0.124,
+     "swan": 0.625
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.16,
+     "salitre": 0.124,
+     "swan": 0.627
+    }
+   ],
+   "ratioSwanSalitre": 6.051
+  },
+  {
+   "nombre": "Ancoradoiro",
+   "punto": {
+    "lat": 42.7539,
+    "lon": -9.1033,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.9,
+     "salitre": 0.266,
+     "swan": 1.025
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.92,
+     "salitre": 0.277,
+     "swan": 1.057
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.92,
+     "salitre": 0.288,
+     "swan": 1.092
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.94,
+     "salitre": 0.314,
+     "swan": 1.131
+    },
+    {
+     "t": 1797156000,
+     "offshore": 0.96,
+     "salitre": 0.337,
+     "swan": 1.168
+    },
+    {
+     "t": 1797159600,
+     "offshore": 1,
+     "salitre": 0.355,
+     "swan": 1.2
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1.02,
+     "salitre": 0.353,
+     "swan": 1.22
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.04,
+     "salitre": 0.36,
+     "swan": 1.229
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.08,
+     "salitre": 0.376,
+     "swan": 1.229
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.1,
+     "salitre": 0.383,
+     "swan": 1.223
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.12,
+     "salitre": 0.383,
+     "swan": 1.215
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.12,
+     "salitre": 0.384,
+     "swan": 1.209
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.14,
+     "salitre": 0.389,
+     "swan": 1.206
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.14,
+     "salitre": 0.39,
+     "swan": 1.206
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.16,
+     "salitre": 0.406,
+     "swan": 1.208
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.16,
+     "salitre": 0.407,
+     "swan": 1.211
+    }
+   ],
+   "ratioSwanSalitre": 3.38
+  },
+  {
+   "nombre": "Lariño",
+   "punto": {
+    "lat": 42.7682,
+    "lon": -9.1294,
+    "km": 0.6
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.96,
+     "salitre": 0.477,
+     "swan": 1.042
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.98,
+     "salitre": 0.511,
+     "swan": 1.067
+    },
+    {
+     "t": 1797148800,
+     "offshore": 1,
+     "salitre": 0.553,
+     "swan": 1.096
+    },
+    {
+     "t": 1797152400,
+     "offshore": 1.02,
+     "salitre": 0.623,
+     "swan": 1.127
+    },
+    {
+     "t": 1797156000,
+     "offshore": 1.04,
+     "salitre": 0.66,
+     "swan": 1.157
+    },
+    {
+     "t": 1797159600,
+     "offshore": 1.08,
+     "salitre": 0.685,
+     "swan": 1.184
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1.1,
+     "salitre": 0.713,
+     "swan": 1.205
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.12,
+     "salitre": 0.725,
+     "swan": 1.22
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.14,
+     "salitre": 0.743,
+     "swan": 1.23
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.16,
+     "salitre": 0.753,
+     "swan": 1.237
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.18,
+     "salitre": 0.77,
+     "swan": 1.242
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.18,
+     "salitre": 0.776,
+     "swan": 1.246
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.2,
+     "salitre": 0.795,
+     "swan": 1.249
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.2,
+     "salitre": 0.796,
+     "swan": 1.249
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.22,
+     "salitre": 0.797,
+     "swan": 1.247
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.22,
+     "salitre": 0.797,
+     "swan": 1.243
+    }
+   ],
+   "ratioSwanSalitre": 1.683
+  },
+  {
+   "nombre": "Carnota",
+   "punto": {
+    "lat": 42.8275,
+    "lon": -9.1121,
+    "km": 0.6
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.94,
+     "salitre": 0.215,
+     "swan": 0.716
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.96,
+     "salitre": 0.207,
+     "swan": 0.726
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.96,
+     "salitre": 0.221,
+     "swan": 0.735
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.98,
+     "salitre": 0.22,
+     "swan": 0.743
+    },
+    {
+     "t": 1797156000,
+     "offshore": 1,
+     "salitre": 0.228,
+     "swan": 0.751
+    },
+    {
+     "t": 1797159600,
+     "offshore": 1.04,
+     "salitre": 0.244,
+     "swan": 0.76
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1.06,
+     "salitre": 0.283,
+     "swan": 0.769
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.08,
+     "salitre": 0.287,
+     "swan": 0.78
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.12,
+     "salitre": 0.293,
+     "swan": 0.793
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.14,
+     "salitre": 0.306,
+     "swan": 0.806
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.16,
+     "salitre": 0.312,
+     "swan": 0.818
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.16,
+     "salitre": 0.33,
+     "swan": 0.826
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.18,
+     "salitre": 0.337,
+     "swan": 0.832
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.18,
+     "salitre": 0.333,
+     "swan": 0.832
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.18,
+     "salitre": 0.339,
+     "swan": 0.828
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.18,
+     "salitre": 0.336,
+     "swan": 0.821
+    }
+   ],
+   "ratioSwanSalitre": 2.717
+  },
+  {
+   "nombre": "Mar de Fora",
+   "punto": {
+    "lat": 42.9074,
+    "lon": -9.2781,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 1.04,
+     "salitre": 0.574,
+     "swan": 0.938
+    },
+    {
+     "t": 1797145200,
+     "offshore": 1.06,
+     "salitre": 0.577,
+     "swan": 0.96
+    },
+    {
+     "t": 1797148800,
+     "offshore": 1.1,
+     "salitre": 0.574,
+     "swan": 0.982
+    },
+    {
+     "t": 1797152400,
+     "offshore": 1.12,
+     "salitre": 0.594,
+     "swan": 1.002
+    },
+    {
+     "t": 1797156000,
+     "offshore": 1.14,
+     "salitre": 0.615,
+     "swan": 1.022
+    },
+    {
+     "t": 1797159600,
+     "offshore": 1.16,
+     "salitre": 0.637,
+     "swan": 1.041
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1.18,
+     "salitre": 0.663,
+     "swan": 1.06
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.2,
+     "salitre": 0.695,
+     "swan": 1.079
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.24,
+     "salitre": 0.717,
+     "swan": 1.097
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.26,
+     "salitre": 0.735,
+     "swan": 1.112
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.28,
+     "salitre": 0.749,
+     "swan": 1.124
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.28,
+     "salitre": 0.765,
+     "swan": 1.131
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.3,
+     "salitre": 0.779,
+     "swan": 1.132
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.3,
+     "salitre": 0.781,
+     "swan": 1.126
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.3,
+     "salitre": 0.789,
+     "swan": 1.116
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.3,
+     "salitre": 0.791,
+     "swan": 1.102
+    }
+   ],
+   "ratioSwanSalitre": 1.553
+  },
+  {
+   "nombre": "Rostro",
+   "punto": {
+    "lat": 42.9709,
+    "lon": -9.2654,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 1.04,
+     "salitre": 0.754,
+     "swan": 1.296
+    },
+    {
+     "t": 1797145200,
+     "offshore": 1.06,
+     "salitre": 0.771,
+     "swan": 1.345
+    },
+    {
+     "t": 1797148800,
+     "offshore": 1.1,
+     "salitre": 0.777,
+     "swan": 1.402
+    },
+    {
+     "t": 1797152400,
+     "offshore": 1.12,
+     "salitre": 0.829,
+     "swan": 1.441
+    },
+    {
+     "t": 1797156000,
+     "offshore": 1.14,
+     "salitre": 0.861,
+     "swan": 1.449
+    },
+    {
+     "t": 1797159600,
+     "offshore": 1.16,
+     "salitre": 0.875,
+     "swan": 1.45
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1.18,
+     "salitre": 0.904,
+     "swan": 1.468
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.2,
+     "salitre": 0.94,
+     "swan": 1.504
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.24,
+     "salitre": 0.969,
+     "swan": 1.552
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.26,
+     "salitre": 0.971,
+     "swan": 1.591
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.28,
+     "salitre": 0.987,
+     "swan": 1.607
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.28,
+     "salitre": 1.003,
+     "swan": 1.605
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.3,
+     "salitre": 1.019,
+     "swan": 1.598
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.3,
+     "salitre": 1.019,
+     "swan": 1.59
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.3,
+     "salitre": 1.022,
+     "swan": 1.574
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.3,
+     "salitre": 1.022,
+     "swan": 1.544
+    }
+   ],
+   "ratioSwanSalitre": 1.628
+  },
+  {
+   "nombre": "Nemiña",
+   "punto": {
+    "lat": 43.0082,
+    "lon": -9.2668,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 1.04,
+     "salitre": 0.416,
+     "swan": 1.123
+    },
+    {
+     "t": 1797145200,
+     "offshore": 1.06,
+     "salitre": 0.386,
+     "swan": 1.164
+    },
+    {
+     "t": 1797148800,
+     "offshore": 1.1,
+     "salitre": 0.405,
+     "swan": 1.212
+    },
+    {
+     "t": 1797152400,
+     "offshore": 1.12,
+     "salitre": 0.402,
+     "swan": 1.265
+    },
+    {
+     "t": 1797156000,
+     "offshore": 1.14,
+     "salitre": 0.421,
+     "swan": 1.317
+    },
+    {
+     "t": 1797159600,
+     "offshore": 1.16,
+     "salitre": 0.413,
+     "swan": 1.36
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1.18,
+     "salitre": 0.424,
+     "swan": 1.389
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.2,
+     "salitre": 0.435,
+     "swan": 1.401
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.24,
+     "salitre": 0.495,
+     "swan": 1.401
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.26,
+     "salitre": 0.459,
+     "swan": 1.391
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.28,
+     "salitre": 0.467,
+     "swan": 1.38
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.28,
+     "salitre": 0.475,
+     "swan": 1.371
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.3,
+     "salitre": 0.482,
+     "swan": 1.365
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.3,
+     "salitre": 0.482,
+     "swan": 1.363
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.3,
+     "salitre": 0.497,
+     "swan": 1.363
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.3,
+     "salitre": 0.497,
+     "swan": 1.364
+    }
+   ],
+   "ratioSwanSalitre": 2.993
+  },
+  {
+   "nombre": "Traba",
+   "punto": {
+    "lat": 43.1959,
+    "lon": -9.0428,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 1.02,
+     "salitre": 0.476,
+     "swan": 0.952
+    },
+    {
+     "t": 1797145200,
+     "offshore": 1.04,
+     "salitre": 0.545,
+     "swan": 0.981
+    },
+    {
+     "t": 1797148800,
+     "offshore": 1.06,
+     "salitre": 0.617,
+     "swan": 1.019
+    },
+    {
+     "t": 1797152400,
+     "offshore": 1.08,
+     "salitre": 0.664,
+     "swan": 1.063
+    },
+    {
+     "t": 1797156000,
+     "offshore": 1.1,
+     "salitre": 0.681,
+     "swan": 1.09
+    },
+    {
+     "t": 1797159600,
+     "offshore": 1.14,
+     "salitre": 0.699,
+     "swan": 1.091
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1.16,
+     "salitre": 0.718,
+     "swan": 1.098
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.18,
+     "salitre": 0.726,
+     "swan": 1.13
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.22,
+     "salitre": 0.731,
+     "swan": 1.174
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.24,
+     "salitre": 0.74,
+     "swan": 1.194
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.24,
+     "salitre": 0.752,
+     "swan": 1.191
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.26,
+     "salitre": 0.747,
+     "swan": 1.182
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.26,
+     "salitre": 0.759,
+     "swan": 1.174
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.26,
+     "salitre": 0.759,
+     "swan": 1.168
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.24,
+     "salitre": 0.741,
+     "swan": 1.163
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.24,
+     "salitre": 0.741,
+     "swan": 1.156
+    }
+   ],
+   "ratioSwanSalitre": 1.584
+  },
+  {
+   "nombre": "Soesto",
+   "punto": {
+    "lat": 43.216,
+    "lon": -9.0236,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 1.06,
+     "salitre": 0.53,
+     "swan": 1.189
+    },
+    {
+     "t": 1797145200,
+     "offshore": 1.08,
+     "salitre": 0.653,
+     "swan": 1.231
+    },
+    {
+     "t": 1797148800,
+     "offshore": 1.1,
+     "salitre": 0.72,
+     "swan": 1.281
+    },
+    {
+     "t": 1797152400,
+     "offshore": 1.12,
+     "salitre": 0.787,
+     "swan": 1.339
+    },
+    {
+     "t": 1797156000,
+     "offshore": 1.14,
+     "salitre": 0.803,
+     "swan": 1.398
+    },
+    {
+     "t": 1797159600,
+     "offshore": 1.18,
+     "salitre": 0.818,
+     "swan": 1.447
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1.2,
+     "salitre": 0.838,
+     "swan": 1.482
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.22,
+     "salitre": 0.856,
+     "swan": 1.506
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.26,
+     "salitre": 0.868,
+     "swan": 1.517
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.28,
+     "salitre": 0.89,
+     "swan": 1.514
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.28,
+     "salitre": 0.889,
+     "swan": 1.506
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.3,
+     "salitre": 0.905,
+     "swan": 1.497
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.3,
+     "salitre": 0.903,
+     "swan": 1.489
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.3,
+     "salitre": 0.904,
+     "swan": 1.483
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.3,
+     "salitre": 0.905,
+     "swan": 1.48
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.3,
+     "salitre": 0.905,
+     "swan": 1.477
+    }
+   ],
+   "ratioSwanSalitre": 1.741
+  },
+  {
+   "nombre": "Seaia",
+   "punto": {
+    "lat": 43.333,
+    "lon": -8.8258,
+    "km": 0.6
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 1.02,
+     "salitre": 0.223,
+     "swan": 0.869
+    },
+    {
+     "t": 1797145200,
+     "offshore": 1.04,
+     "salitre": 0.241,
+     "swan": 0.902
+    },
+    {
+     "t": 1797148800,
+     "offshore": 1.08,
+     "salitre": 0.269,
+     "swan": 0.948
+    },
+    {
+     "t": 1797152400,
+     "offshore": 1.1,
+     "salitre": 0.33,
+     "swan": 1.001
+    },
+    {
+     "t": 1797156000,
+     "offshore": 1.12,
+     "salitre": 0.363,
+     "swan": 1.056
+    },
+    {
+     "t": 1797159600,
+     "offshore": 1.14,
+     "salitre": 0.314,
+     "swan": 1.097
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1.16,
+     "salitre": 0.327,
+     "swan": 1.121
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.18,
+     "salitre": 0.323,
+     "swan": 1.13
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.22,
+     "salitre": 0.324,
+     "swan": 1.129
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.24,
+     "salitre": 0.328,
+     "swan": 1.119
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.26,
+     "salitre": 0.3,
+     "swan": 1.1
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.26,
+     "salitre": 0.306,
+     "swan": 1.076
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.28,
+     "salitre": 0.301,
+     "swan": 1.054
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.28,
+     "salitre": 0.295,
+     "swan": 1.039
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.28,
+     "salitre": 0.275,
+     "swan": 1.032
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.28,
+     "salitre": 0.272,
+     "swan": 1.03
+    }
+   ],
+   "ratioSwanSalitre": 3.516
+  },
+  {
+   "nombre": "Malpica",
+   "punto": {
+    "lat": 43.3258,
+    "lon": -8.8138,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.88,
+     "salitre": 0.305,
+     "swan": 0.909
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.9,
+     "salitre": 0.457,
+     "swan": 0.941
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.9,
+     "salitre": 0.502,
+     "swan": 0.983
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.92,
+     "salitre": 0.601,
+     "swan": 1.033
+    },
+    {
+     "t": 1797156000,
+     "offshore": 0.94,
+     "salitre": 0.624,
+     "swan": 1.082
+    },
+    {
+     "t": 1797159600,
+     "offshore": 0.96,
+     "salitre": 0.606,
+     "swan": 1.122
+    },
+    {
+     "t": 1797163200,
+     "offshore": 0.98,
+     "salitre": 0.611,
+     "swan": 1.144
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1,
+     "salitre": 0.61,
+     "swan": 1.154
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.02,
+     "salitre": 0.628,
+     "swan": 1.157
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.04,
+     "salitre": 0.627,
+     "swan": 1.152
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.04,
+     "salitre": 0.618,
+     "swan": 1.14
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.06,
+     "salitre": 0.612,
+     "swan": 1.122
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.06,
+     "salitre": 0.601,
+     "swan": 1.104
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.06,
+     "salitre": 0.59,
+     "swan": 1.091
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.06,
+     "salitre": 0.582,
+     "swan": 1.083
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.06,
+     "salitre": 0.571,
+     "swan": 1.077
+    }
+   ],
+   "ratioSwanSalitre": 1.851
+  },
+  {
+   "nombre": "Razo",
+   "punto": {
+    "lat": 43.2963,
+    "lon": -8.7041,
+    "km": 0.6
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.78,
+     "salitre": 0.33,
+     "swan": 0.78
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.78,
+     "salitre": 0.384,
+     "swan": 0.787
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.8,
+     "salitre": 0.432,
+     "swan": 0.798
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.8,
+     "salitre": 0.482,
+     "swan": 0.809
+    },
+    {
+     "t": 1797156000,
+     "offshore": 0.82,
+     "salitre": 0.487,
+     "swan": 0.818
+    },
+    {
+     "t": 1797159600,
+     "offshore": 0.84,
+     "salitre": 0.468,
+     "swan": 0.827
+    },
+    {
+     "t": 1797163200,
+     "offshore": 0.86,
+     "salitre": 0.459,
+     "swan": 0.84
+    },
+    {
+     "t": 1797166800,
+     "offshore": 0.88,
+     "salitre": 0.463,
+     "swan": 0.858
+    },
+    {
+     "t": 1797170400,
+     "offshore": 0.88,
+     "salitre": 0.468,
+     "swan": 0.879
+    },
+    {
+     "t": 1797174000,
+     "offshore": 0.9,
+     "salitre": 0.474,
+     "swan": 0.899
+    },
+    {
+     "t": 1797177600,
+     "offshore": 0.9,
+     "salitre": 0.473,
+     "swan": 0.914
+    },
+    {
+     "t": 1797181200,
+     "offshore": 0.92,
+     "salitre": 0.478,
+     "swan": 0.92
+    },
+    {
+     "t": 1797184800,
+     "offshore": 0.92,
+     "salitre": 0.475,
+     "swan": 0.919
+    },
+    {
+     "t": 1797188400,
+     "offshore": 0.92,
+     "salitre": 0.473,
+     "swan": 0.913
+    },
+    {
+     "t": 1797192000,
+     "offshore": 0.92,
+     "salitre": 0.462,
+     "swan": 0.902
+    },
+    {
+     "t": 1797195600,
+     "offshore": 0.92,
+     "salitre": 0.46,
+     "swan": 0.887
+    }
+   ],
+   "ratioSwanSalitre": 1.925
+  },
+  {
+   "nombre": "Baldaio",
+   "punto": {
+    "lat": 43.3029,
+    "lon": -8.6691,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.78,
+     "salitre": 0.363,
+     "swan": 0.865
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.78,
+     "salitre": 0.439,
+     "swan": 0.876
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.8,
+     "salitre": 0.485,
+     "swan": 0.895
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.8,
+     "salitre": 0.499,
+     "swan": 0.919
+    },
+    {
+     "t": 1797156000,
+     "offshore": 0.82,
+     "salitre": 0.504,
+     "swan": 0.945
+    },
+    {
+     "t": 1797159600,
+     "offshore": 0.84,
+     "salitre": 0.493,
+     "swan": 0.968
+    },
+    {
+     "t": 1797163200,
+     "offshore": 0.86,
+     "salitre": 0.504,
+     "swan": 0.988
+    },
+    {
+     "t": 1797166800,
+     "offshore": 0.88,
+     "salitre": 0.511,
+     "swan": 1.006
+    },
+    {
+     "t": 1797170400,
+     "offshore": 0.88,
+     "salitre": 0.518,
+     "swan": 1.025
+    },
+    {
+     "t": 1797174000,
+     "offshore": 0.9,
+     "salitre": 0.527,
+     "swan": 1.041
+    },
+    {
+     "t": 1797177600,
+     "offshore": 0.9,
+     "salitre": 0.526,
+     "swan": 1.052
+    },
+    {
+     "t": 1797181200,
+     "offshore": 0.92,
+     "salitre": 0.535,
+     "swan": 1.056
+    },
+    {
+     "t": 1797184800,
+     "offshore": 0.92,
+     "salitre": 0.533,
+     "swan": 1.054
+    },
+    {
+     "t": 1797188400,
+     "offshore": 0.92,
+     "salitre": 0.532,
+     "swan": 1.048
+    },
+    {
+     "t": 1797192000,
+     "offshore": 0.92,
+     "salitre": 0.522,
+     "swan": 1.04
+    },
+    {
+     "t": 1797195600,
+     "offshore": 0.92,
+     "salitre": 0.521,
+     "swan": 1.028
+    }
+   ],
+   "ratioSwanSalitre": 1.974
+  },
+  {
+   "nombre": "Caión",
+   "punto": {
+    "lat": 43.3205,
+    "lon": -8.6127,
+    "km": 0.6
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.72,
+     "salitre": 0.455,
+     "swan": 0.894
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.72,
+     "salitre": 0.465,
+     "swan": 0.904
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.72,
+     "salitre": 0.464,
+     "swan": 0.917
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.72,
+     "salitre": 0.461,
+     "swan": 0.931
+    },
+    {
+     "t": 1797156000,
+     "offshore": 0.74,
+     "salitre": 0.451,
+     "swan": 0.944
+    },
+    {
+     "t": 1797159600,
+     "offshore": 0.76,
+     "salitre": 0.46,
+     "swan": 0.956
+    },
+    {
+     "t": 1797163200,
+     "offshore": 0.78,
+     "salitre": 0.451,
+     "swan": 0.971
+    },
+    {
+     "t": 1797166800,
+     "offshore": 0.8,
+     "salitre": 0.462,
+     "swan": 0.989
+    },
+    {
+     "t": 1797170400,
+     "offshore": 0.8,
+     "salitre": 0.467,
+     "swan": 1.009
+    },
+    {
+     "t": 1797174000,
+     "offshore": 0.82,
+     "salitre": 0.478,
+     "swan": 1.03
+    },
+    {
+     "t": 1797177600,
+     "offshore": 0.82,
+     "salitre": 0.49,
+     "swan": 1.051
+    },
+    {
+     "t": 1797181200,
+     "offshore": 0.84,
+     "salitre": 0.483,
+     "swan": 1.068
+    },
+    {
+     "t": 1797184800,
+     "offshore": 0.84,
+     "salitre": 0.494,
+     "swan": 1.078
+    },
+    {
+     "t": 1797188400,
+     "offshore": 0.84,
+     "salitre": 0.494,
+     "swan": 1.078
+    },
+    {
+     "t": 1797192000,
+     "offshore": 0.82,
+     "salitre": 0.494,
+     "swan": 1.071
+    },
+    {
+     "t": 1797195600,
+     "offshore": 0.82,
+     "salitre": 0.494,
+     "swan": 1.057
+    }
+   ],
+   "ratioSwanSalitre": 2.145
+  },
+  {
+   "nombre": "Barrañán",
+   "punto": {
+    "lat": 43.3135,
+    "lon": -8.5531,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.72,
+     "salitre": 0.336,
+     "swan": 0.702
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.72,
+     "salitre": 0.334,
+     "swan": 0.702
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.72,
+     "salitre": 0.327,
+     "swan": 0.704
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.72,
+     "salitre": 0.331,
+     "swan": 0.71
+    },
+    {
+     "t": 1797156000,
+     "offshore": 0.74,
+     "salitre": 0.313,
+     "swan": 0.72
+    },
+    {
+     "t": 1797159600,
+     "offshore": 0.76,
+     "salitre": 0.307,
+     "swan": 0.732
+    },
+    {
+     "t": 1797163200,
+     "offshore": 0.78,
+     "salitre": 0.29,
+     "swan": 0.748
+    },
+    {
+     "t": 1797166800,
+     "offshore": 0.8,
+     "salitre": 0.298,
+     "swan": 0.764
+    },
+    {
+     "t": 1797170400,
+     "offshore": 0.8,
+     "salitre": 0.3,
+     "swan": 0.778
+    },
+    {
+     "t": 1797174000,
+     "offshore": 0.82,
+     "salitre": 0.307,
+     "swan": 0.791
+    },
+    {
+     "t": 1797177600,
+     "offshore": 0.82,
+     "salitre": 0.317,
+     "swan": 0.8
+    },
+    {
+     "t": 1797181200,
+     "offshore": 0.84,
+     "salitre": 0.311,
+     "swan": 0.807
+    },
+    {
+     "t": 1797184800,
+     "offshore": 0.84,
+     "salitre": 0.318,
+     "swan": 0.809
+    },
+    {
+     "t": 1797188400,
+     "offshore": 0.84,
+     "salitre": 0.319,
+     "swan": 0.807
+    },
+    {
+     "t": 1797192000,
+     "offshore": 0.82,
+     "salitre": 0.321,
+     "swan": 0.801
+    },
+    {
+     "t": 1797195600,
+     "offshore": 0.82,
+     "salitre": 0.321,
+     "swan": 0.792
+    }
+   ],
+   "ratioSwanSalitre": 2.524
+  },
+  {
+   "nombre": "Valcovo",
+   "punto": {
+    "lat": 43.3183,
+    "lon": -8.5351,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.66,
+     "salitre": 0.48,
+     "swan": 0.805
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.68,
+     "salitre": 0.49,
+     "swan": 0.811
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.68,
+     "salitre": 0.523,
+     "swan": 0.823
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.7,
+     "salitre": 0.541,
+     "swan": 0.843
+    },
+    {
+     "t": 1797156000,
+     "offshore": 0.72,
+     "salitre": 0.543,
+     "swan": 0.87
+    },
+    {
+     "t": 1797159600,
+     "offshore": 0.72,
+     "salitre": 0.569,
+     "swan": 0.902
+    },
+    {
+     "t": 1797163200,
+     "offshore": 0.74,
+     "salitre": 0.57,
+     "swan": 0.934
+    },
+    {
+     "t": 1797166800,
+     "offshore": 0.76,
+     "salitre": 0.585,
+     "swan": 0.963
+    },
+    {
+     "t": 1797170400,
+     "offshore": 0.76,
+     "salitre": 0.568,
+     "swan": 0.985
+    },
+    {
+     "t": 1797174000,
+     "offshore": 0.78,
+     "salitre": 0.583,
+     "swan": 1
+    },
+    {
+     "t": 1797177600,
+     "offshore": 0.78,
+     "salitre": 0.598,
+     "swan": 1.009
+    },
+    {
+     "t": 1797181200,
+     "offshore": 0.78,
+     "salitre": 0.598,
+     "swan": 1.014
+    },
+    {
+     "t": 1797184800,
+     "offshore": 0.78,
+     "salitre": 0.612,
+     "swan": 1.015
+    },
+    {
+     "t": 1797188400,
+     "offshore": 0.78,
+     "salitre": 0.612,
+     "swan": 1.012
+    },
+    {
+     "t": 1797192000,
+     "offshore": 0.78,
+     "salitre": 0.614,
+     "swan": 1.007
+    },
+    {
+     "t": 1797195600,
+     "offshore": 0.78,
+     "salitre": 0.61,
+     "swan": 1
+    }
+   ],
+   "ratioSwanSalitre": 1.654
+  },
+  {
+   "nombre": "Repibelo",
+   "punto": {
+    "lat": 43.3248,
+    "lon": -8.5236,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.66,
+     "salitre": 0.41,
+     "swan": 0.968
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.68,
+     "salitre": 0.419,
+     "swan": 0.995
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.68,
+     "salitre": 0.436,
+     "swan": 1.034
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.7,
+     "salitre": 0.431,
+     "swan": 1.087
+    },
+    {
+     "t": 1797156000,
+     "offshore": 0.72,
+     "salitre": 0.44,
+     "swan": 1.151
+    },
+    {
+     "t": 1797159600,
+     "offshore": 0.72,
+     "salitre": 0.47,
+     "swan": 1.217
+    },
+    {
+     "t": 1797163200,
+     "offshore": 0.74,
+     "salitre": 0.477,
+     "swan": 1.275
+    },
+    {
+     "t": 1797166800,
+     "offshore": 0.76,
+     "salitre": 0.49,
+     "swan": 1.319
+    },
+    {
+     "t": 1797170400,
+     "offshore": 0.76,
+     "salitre": 0.501,
+     "swan": 1.346
+    },
+    {
+     "t": 1797174000,
+     "offshore": 0.78,
+     "salitre": 0.514,
+     "swan": 1.359
+    },
+    {
+     "t": 1797177600,
+     "offshore": 0.78,
+     "salitre": 0.528,
+     "swan": 1.363
+    },
+    {
+     "t": 1797181200,
+     "offshore": 0.78,
+     "salitre": 0.528,
+     "swan": 1.364
+    },
+    {
+     "t": 1797184800,
+     "offshore": 0.78,
+     "salitre": 0.541,
+     "swan": 1.366
+    },
+    {
+     "t": 1797188400,
+     "offshore": 0.78,
+     "salitre": 0.541,
+     "swan": 1.369
+    },
+    {
+     "t": 1797192000,
+     "offshore": 0.78,
+     "salitre": 0.542,
+     "swan": 1.374
+    },
+    {
+     "t": 1797195600,
+     "offshore": 0.78,
+     "salitre": 0.542,
+     "swan": 1.38
+    }
+   ],
+   "ratioSwanSalitre": 2.581
+  },
+  {
+   "nombre": "Sabón",
+   "punto": {
+    "lat": 43.33,
+    "lon": -8.512,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.66,
+     "salitre": 0.256,
+     "swan": 0.902
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.68,
+     "salitre": 0.269,
+     "swan": 0.921
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.68,
+     "salitre": 0.299,
+     "swan": 0.948
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.7,
+     "salitre": 0.304,
+     "swan": 0.985
+    },
+    {
+     "t": 1797156000,
+     "offshore": 0.72,
+     "salitre": 0.305,
+     "swan": 1.027
+    },
+    {
+     "t": 1797159600,
+     "offshore": 0.72,
+     "salitre": 0.323,
+     "swan": 1.07
+    },
+    {
+     "t": 1797163200,
+     "offshore": 0.74,
+     "salitre": 0.337,
+     "swan": 1.113
+    },
+    {
+     "t": 1797166800,
+     "offshore": 0.76,
+     "salitre": 0.348,
+     "swan": 1.152
+    },
+    {
+     "t": 1797170400,
+     "offshore": 0.76,
+     "salitre": 0.346,
+     "swan": 1.184
+    },
+    {
+     "t": 1797174000,
+     "offshore": 0.78,
+     "salitre": 0.356,
+     "swan": 1.206
+    },
+    {
+     "t": 1797177600,
+     "offshore": 0.78,
+     "salitre": 0.366,
+     "swan": 1.219
+    },
+    {
+     "t": 1797181200,
+     "offshore": 0.78,
+     "salitre": 0.366,
+     "swan": 1.226
+    },
+    {
+     "t": 1797184800,
+     "offshore": 0.78,
+     "salitre": 0.376,
+     "swan": 1.229
+    },
+    {
+     "t": 1797188400,
+     "offshore": 0.78,
+     "salitre": 0.377,
+     "swan": 1.229
+    },
+    {
+     "t": 1797192000,
+     "offshore": 0.78,
+     "salitre": 0.381,
+     "swan": 1.227
+    },
+    {
+     "t": 1797195600,
+     "offshore": 0.78,
+     "salitre": 0.381,
+     "swan": 1.221
+    }
+   ],
+   "ratioSwanSalitre": 3.313
+  },
+  {
+   "nombre": "Orzán",
+   "punto": {
+    "lat": 43.3756,
+    "lon": -8.4061,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.9,
+     "salitre": 0.251,
+     "swan": 0.567
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.92,
+     "salitre": 0.284,
+     "swan": 0.577
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.94,
+     "salitre": 0.277,
+     "swan": 0.59
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.96,
+     "salitre": 0.274,
+     "swan": 0.606
+    },
+    {
+     "t": 1797156000,
+     "offshore": 0.98,
+     "salitre": 0.288,
+     "swan": 0.626
+    },
+    {
+     "t": 1797159600,
+     "offshore": 1,
+     "salitre": 0.317,
+     "swan": 0.649
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1.02,
+     "salitre": 0.349,
+     "swan": 0.674
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.04,
+     "salitre": 0.355,
+     "swan": 0.7
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.06,
+     "salitre": 0.362,
+     "swan": 0.725
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.08,
+     "salitre": 0.358,
+     "swan": 0.746
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.1,
+     "salitre": 0.367,
+     "swan": 0.762
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.1,
+     "salitre": 0.363,
+     "swan": 0.773
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.12,
+     "salitre": 0.372,
+     "swan": 0.779
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.12,
+     "salitre": 0.37,
+     "swan": 0.778
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.12,
+     "salitre": 0.371,
+     "swan": 0.772
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.12,
+     "salitre": 0.369,
+     "swan": 0.762
+    }
+   ],
+   "ratioSwanSalitre": 2.084
+  },
+  {
+   "nombre": "Riazor",
+   "punto": {
+    "lat": 43.3708,
+    "lon": -8.4104,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.9,
+     "salitre": 0.194,
+     "swan": 0.512
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.92,
+     "salitre": 0.231,
+     "swan": 0.513
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.94,
+     "salitre": 0.264,
+     "swan": 0.516
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.96,
+     "salitre": 0.266,
+     "swan": 0.523
+    },
+    {
+     "t": 1797156000,
+     "offshore": 0.98,
+     "salitre": 0.256,
+     "swan": 0.533
+    },
+    {
+     "t": 1797159600,
+     "offshore": 1,
+     "salitre": 0.281,
+     "swan": 0.546
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1.02,
+     "salitre": 0.308,
+     "swan": 0.56
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.04,
+     "salitre": 0.307,
+     "swan": 0.571
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.06,
+     "salitre": 0.313,
+     "swan": 0.581
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.08,
+     "salitre": 0.299,
+     "swan": 0.586
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.1,
+     "salitre": 0.305,
+     "swan": 0.588
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.1,
+     "salitre": 0.297,
+     "swan": 0.586
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.12,
+     "salitre": 0.302,
+     "swan": 0.583
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.12,
+     "salitre": 0.294,
+     "swan": 0.58
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.12,
+     "salitre": 0.294,
+     "swan": 0.576
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.12,
+     "salitre": 0.286,
+     "swan": 0.572
+    }
+   ],
+   "ratioSwanSalitre": 1.96
+  },
+  {
+   "nombre": "Matadero",
+   "punto": {
+    "lat": 43.377,
+    "lon": -8.4066,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.92,
+     "salitre": 0.384,
+     "swan": 0.567
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.94,
+     "salitre": 0.424,
+     "swan": 0.577
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.94,
+     "salitre": 0.468,
+     "swan": 0.59
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.96,
+     "salitre": 0.525,
+     "swan": 0.606
+    },
+    {
+     "t": 1797156000,
+     "offshore": 0.98,
+     "salitre": 0.49,
+     "swan": 0.626
+    },
+    {
+     "t": 1797159600,
+     "offshore": 1.02,
+     "salitre": 0.521,
+     "swan": 0.649
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1.04,
+     "salitre": 0.482,
+     "swan": 0.674
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.06,
+     "salitre": 0.548,
+     "swan": 0.7
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.08,
+     "salitre": 0.558,
+     "swan": 0.725
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.1,
+     "salitre": 0.569,
+     "swan": 0.746
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.1,
+     "salitre": 0.578,
+     "swan": 0.762
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.12,
+     "salitre": 0.578,
+     "swan": 0.773
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.12,
+     "salitre": 0.587,
+     "swan": 0.779
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.12,
+     "salitre": 0.585,
+     "swan": 0.778
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.12,
+     "salitre": 0.584,
+     "swan": 0.772
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.12,
+     "salitre": 0.582,
+     "swan": 0.762
+    }
+   ],
+   "ratioSwanSalitre": 1.318
+  },
+  {
+   "nombre": "Santa Cristina",
+   "punto": {
+    "lat": 43.342,
+    "lon": -8.3774,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.96,
+     "salitre": 0.073,
+     "swan": 0.238
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.98,
+     "salitre": 0.053,
+     "swan": 0.237
+    },
+    {
+     "t": 1797148800,
+     "offshore": 1,
+     "salitre": 0.12,
+     "swan": 0.238
+    },
+    {
+     "t": 1797152400,
+     "offshore": 1.02,
+     "salitre": 0.09,
+     "swan": 0.241
+    },
+    {
+     "t": 1797156000,
+     "offshore": 1.04,
+     "salitre": 0.076,
+     "swan": 0.244
+    },
+    {
+     "t": 1797159600,
+     "offshore": 1.08,
+     "salitre": 0.08,
+     "swan": 0.248
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1.1,
+     "salitre": 0.09,
+     "swan": 0.252
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.12,
+     "salitre": 0.087,
+     "swan": 0.254
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.14,
+     "salitre": 0.088,
+     "swan": 0.254
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.16,
+     "salitre": 0.084,
+     "swan": 0.251
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.16,
+     "salitre": 0.08,
+     "swan": 0.246
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.18,
+     "salitre": 0.08,
+     "swan": 0.241
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.18,
+     "salitre": 0.076,
+     "swan": 0.236
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.18,
+     "salitre": 0.075,
+     "swan": 0.234
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.2,
+     "salitre": 0.071,
+     "swan": 0.232
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.2,
+     "salitre": 0.07,
+     "swan": 0.232
+    }
+   ],
+   "ratioSwanSalitre": 3.1
+  },
+  {
+   "nombre": "Bastiagueiro",
+   "punto": {
+    "lat": 43.3434,
+    "lon": -8.3643,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.88,
+     "salitre": 0.051,
+     "swan": 0.338
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.9,
+     "salitre": 0.07,
+     "swan": 0.336
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.92,
+     "salitre": 0.104,
+     "swan": 0.335
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.94,
+     "salitre": 0.106,
+     "swan": 0.337
+    },
+    {
+     "t": 1797156000,
+     "offshore": 0.96,
+     "salitre": 0.056,
+     "swan": 0.34
+    },
+    {
+     "t": 1797159600,
+     "offshore": 0.98,
+     "salitre": 0.115,
+     "swan": 0.344
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1,
+     "salitre": 0.065,
+     "swan": 0.35
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.02,
+     "salitre": 0.066,
+     "swan": 0.353
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.04,
+     "salitre": 0.065,
+     "swan": 0.355
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.06,
+     "salitre": 0.066,
+     "swan": 0.355
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.08,
+     "salitre": 0.127,
+     "swan": 0.353
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.08,
+     "salitre": 0.127,
+     "swan": 0.35
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.1,
+     "salitre": 0.122,
+     "swan": 0.346
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.1,
+     "salitre": 0.121,
+     "swan": 0.343
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.1,
+     "salitre": 0.114,
+     "swan": 0.34
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.1,
+     "salitre": 0.113,
+     "swan": 0.338
+    }
+   ],
+   "ratioSwanSalitre": 3.221
+  },
+  {
+   "nombre": "Doniños",
+   "punto": {
+    "lat": 43.5009,
+    "lon": -8.3223,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 1,
+     "salitre": 0.627,
+     "swan": 1.252
+    },
+    {
+     "t": 1797145200,
+     "offshore": 1.02,
+     "salitre": 0.638,
+     "swan": 1.294
+    },
+    {
+     "t": 1797148800,
+     "offshore": 1.02,
+     "salitre": 0.648,
+     "swan": 1.343
+    },
+    {
+     "t": 1797152400,
+     "offshore": 1.04,
+     "salitre": 0.69,
+     "swan": 1.399
+    },
+    {
+     "t": 1797156000,
+     "offshore": 1.08,
+     "salitre": 0.724,
+     "swan": 1.46
+    },
+    {
+     "t": 1797159600,
+     "offshore": 1.1,
+     "salitre": 0.764,
+     "swan": 1.519
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1.14,
+     "salitre": 0.792,
+     "swan": 1.574
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.16,
+     "salitre": 0.806,
+     "swan": 1.618
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.18,
+     "salitre": 0.824,
+     "swan": 1.65
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.2,
+     "salitre": 0.838,
+     "swan": 1.671
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.22,
+     "salitre": 0.857,
+     "swan": 1.683
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.22,
+     "salitre": 0.856,
+     "swan": 1.687
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.24,
+     "salitre": 0.855,
+     "swan": 1.685
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.24,
+     "salitre": 0.854,
+     "swan": 1.68
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.26,
+     "salitre": 0.871,
+     "swan": 1.672
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.26,
+     "salitre": 0.87,
+     "swan": 1.66
+    }
+   ],
+   "ratioSwanSalitre": 1.994
+  },
+  {
+   "nombre": "San Jorge",
+   "punto": {
+    "lat": 43.5328,
+    "lon": -8.3008,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 1,
+     "salitre": 0.499,
+     "swan": 0.886
+    },
+    {
+     "t": 1797145200,
+     "offshore": 1.02,
+     "salitre": 0.51,
+     "swan": 0.915
+    },
+    {
+     "t": 1797148800,
+     "offshore": 1.02,
+     "salitre": 0.505,
+     "swan": 0.951
+    },
+    {
+     "t": 1797152400,
+     "offshore": 1.04,
+     "salitre": 0.523,
+     "swan": 0.993
+    },
+    {
+     "t": 1797156000,
+     "offshore": 1.08,
+     "salitre": 0.548,
+     "swan": 1.036
+    },
+    {
+     "t": 1797159600,
+     "offshore": 1.1,
+     "salitre": 0.573,
+     "swan": 1.073
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1.14,
+     "salitre": 0.604,
+     "swan": 1.11
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.16,
+     "salitre": 0.614,
+     "swan": 1.141
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.18,
+     "salitre": 0.627,
+     "swan": 1.165
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.2,
+     "salitre": 0.638,
+     "swan": 1.18
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.22,
+     "salitre": 0.651,
+     "swan": 1.187
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.22,
+     "salitre": 0.653,
+     "swan": 1.192
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.24,
+     "salitre": 0.669,
+     "swan": 1.194
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.24,
+     "salitre": 0.67,
+     "swan": 1.196
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.26,
+     "salitre": 0.684,
+     "swan": 1.196
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.26,
+     "salitre": 0.685,
+     "swan": 1.194
+    }
+   ],
+   "ratioSwanSalitre": 1.838
+  },
+  {
+   "nombre": "Santa Comba",
+   "punto": {
+    "lat": 43.5589,
+    "lon": -8.2911,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.98,
+     "salitre": 0.412,
+     "swan": 1.05
+    },
+    {
+     "t": 1797145200,
+     "offshore": 1,
+     "salitre": 0.5,
+     "swan": 1.075
+    },
+    {
+     "t": 1797148800,
+     "offshore": 1.02,
+     "salitre": 0.513,
+     "swan": 1.103
+    },
+    {
+     "t": 1797152400,
+     "offshore": 1.04,
+     "salitre": 0.557,
+     "swan": 1.135
+    },
+    {
+     "t": 1797156000,
+     "offshore": 1.06,
+     "salitre": 0.565,
+     "swan": 1.16
+    },
+    {
+     "t": 1797159600,
+     "offshore": 1.08,
+     "salitre": 0.578,
+     "swan": 1.176
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1.1,
+     "salitre": 0.633,
+     "swan": 1.194
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.12,
+     "salitre": 0.626,
+     "swan": 1.222
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.14,
+     "salitre": 0.647,
+     "swan": 1.258
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.16,
+     "salitre": 0.639,
+     "swan": 1.293
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.18,
+     "salitre": 0.662,
+     "swan": 1.316
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.18,
+     "salitre": 0.68,
+     "swan": 1.325
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.2,
+     "salitre": 0.691,
+     "swan": 1.323
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.2,
+     "salitre": 0.681,
+     "swan": 1.315
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.22,
+     "salitre": 0.671,
+     "swan": 1.303
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.22,
+     "salitre": 0.662,
+     "swan": 1.282
+    }
+   ],
+   "ratioSwanSalitre": 1.988
+  },
+  {
+   "nombre": "Ponzos",
+   "punto": {
+    "lat": 43.5576,
+    "lon": -8.27,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.98,
+     "salitre": 0.444,
+     "swan": 0.994
+    },
+    {
+     "t": 1797145200,
+     "offshore": 1,
+     "salitre": 0.509,
+     "swan": 1.02
+    },
+    {
+     "t": 1797148800,
+     "offshore": 1.02,
+     "salitre": 0.538,
+     "swan": 1.052
+    },
+    {
+     "t": 1797152400,
+     "offshore": 1.04,
+     "salitre": 0.581,
+     "swan": 1.089
+    },
+    {
+     "t": 1797156000,
+     "offshore": 1.06,
+     "salitre": 0.574,
+     "swan": 1.128
+    },
+    {
+     "t": 1797159600,
+     "offshore": 1.08,
+     "salitre": 0.59,
+     "swan": 1.156
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1.1,
+     "salitre": 0.63,
+     "swan": 1.176
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.12,
+     "salitre": 0.63,
+     "swan": 1.201
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.14,
+     "salitre": 0.649,
+     "swan": 1.226
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.16,
+     "salitre": 0.647,
+     "swan": 1.243
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.18,
+     "salitre": 0.656,
+     "swan": 1.255
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.18,
+     "salitre": 0.666,
+     "swan": 1.26
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.2,
+     "salitre": 0.684,
+     "swan": 1.26
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.2,
+     "salitre": 0.676,
+     "swan": 1.258
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.22,
+     "salitre": 0.669,
+     "swan": 1.253
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.22,
+     "salitre": 0.663,
+     "swan": 1.244
+    }
+   ],
+   "ratioSwanSalitre": 1.906
+  },
+  {
+   "nombre": "Campelo",
+   "punto": {
+    "lat": 43.5853,
+    "lon": -8.2177,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.98,
+     "salitre": 0.616,
+     "swan": 1.103
+    },
+    {
+     "t": 1797145200,
+     "offshore": 1,
+     "salitre": 0.669,
+     "swan": 1.134
+    },
+    {
+     "t": 1797148800,
+     "offshore": 1.02,
+     "salitre": 0.71,
+     "swan": 1.176
+    },
+    {
+     "t": 1797152400,
+     "offshore": 1.04,
+     "salitre": 0.735,
+     "swan": 1.23
+    },
+    {
+     "t": 1797156000,
+     "offshore": 1.06,
+     "salitre": 0.729,
+     "swan": 1.291
+    },
+    {
+     "t": 1797159600,
+     "offshore": 1.08,
+     "salitre": 0.731,
+     "swan": 1.348
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1.1,
+     "salitre": 0.76,
+     "swan": 1.393
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.12,
+     "salitre": 0.777,
+     "swan": 1.425
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.14,
+     "salitre": 0.811,
+     "swan": 1.443
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.16,
+     "salitre": 0.829,
+     "swan": 1.448
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.18,
+     "salitre": 0.816,
+     "swan": 1.447
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.18,
+     "salitre": 0.818,
+     "swan": 1.444
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.2,
+     "salitre": 0.83,
+     "swan": 1.441
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.2,
+     "salitre": 0.828,
+     "swan": 1.442
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.22,
+     "salitre": 0.827,
+     "swan": 1.443
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.22,
+     "salitre": 0.834,
+     "swan": 1.443
+    }
+   ],
+   "ratioSwanSalitre": 1.765
+  },
+  {
+   "nombre": "Valdoviño",
+   "punto": {
+    "lat": 43.6174,
+    "lon": -8.1542,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 1.02,
+     "salitre": 0.657,
+     "swan": 1.057
+    },
+    {
+     "t": 1797145200,
+     "offshore": 1.04,
+     "salitre": 0.636,
+     "swan": 1.079
+    },
+    {
+     "t": 1797148800,
+     "offshore": 1.08,
+     "salitre": 0.677,
+     "swan": 1.108
+    },
+    {
+     "t": 1797152400,
+     "offshore": 1.1,
+     "salitre": 0.699,
+     "swan": 1.143
+    },
+    {
+     "t": 1797156000,
+     "offshore": 1.12,
+     "salitre": 0.709,
+     "swan": 1.181
+    },
+    {
+     "t": 1797159600,
+     "offshore": 1.14,
+     "salitre": 0.732,
+     "swan": 1.222
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1.16,
+     "salitre": 0.756,
+     "swan": 1.257
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.18,
+     "salitre": 0.769,
+     "swan": 1.285
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.22,
+     "salitre": 0.791,
+     "swan": 1.305
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.24,
+     "salitre": 0.804,
+     "swan": 1.317
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.26,
+     "salitre": 0.786,
+     "swan": 1.324
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.26,
+     "salitre": 0.771,
+     "swan": 1.328
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.28,
+     "salitre": 0.803,
+     "swan": 1.328
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.28,
+     "salitre": 0.805,
+     "swan": 1.325
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.28,
+     "salitre": 0.827,
+     "swan": 1.32
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.28,
+     "salitre": 0.808,
+     "swan": 1.312
+    }
+   ],
+   "ratioSwanSalitre": 1.654
+  },
+  {
+   "nombre": "Pantín",
+   "punto": {
+    "lat": 43.6425,
+    "lon": -8.1148,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 1.02,
+     "salitre": 0.724,
+     "swan": 1.078
+    },
+    {
+     "t": 1797145200,
+     "offshore": 1.04,
+     "salitre": 0.746,
+     "swan": 1.1
+    },
+    {
+     "t": 1797148800,
+     "offshore": 1.04,
+     "salitre": 0.791,
+     "swan": 1.128
+    },
+    {
+     "t": 1797152400,
+     "offshore": 1.06,
+     "salitre": 0.839,
+     "swan": 1.162
+    },
+    {
+     "t": 1797156000,
+     "offshore": 1.1,
+     "salitre": 0.866,
+     "swan": 1.2
+    },
+    {
+     "t": 1797159600,
+     "offshore": 1.12,
+     "salitre": 0.884,
+     "swan": 1.239
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1.16,
+     "salitre": 0.917,
+     "swan": 1.276
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.18,
+     "salitre": 0.932,
+     "swan": 1.306
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.18,
+     "salitre": 0.932,
+     "swan": 1.33
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.2,
+     "salitre": 0.94,
+     "swan": 1.348
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.22,
+     "salitre": 0.923,
+     "swan": 1.361
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.22,
+     "salitre": 0.941,
+     "swan": 1.37
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.24,
+     "salitre": 0.988,
+     "swan": 1.374
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.24,
+     "salitre": 0.985,
+     "swan": 1.375
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.26,
+     "salitre": 0.98,
+     "swan": 1.372
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.26,
+     "salitre": 0.983,
+     "swan": 1.364
+    }
+   ],
+   "ratioSwanSalitre": 1.402
+  },
+  {
+   "nombre": "Vilarrube",
+   "punto": {
+    "lat": 43.6473,
+    "lon": -8.0741,
+    "km": 0.6
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 1.02,
+     "salitre": 0.049,
+     "swan": 0.65
+    },
+    {
+     "t": 1797145200,
+     "offshore": 1.04,
+     "salitre": 0.061,
+     "swan": 0.673
+    },
+    {
+     "t": 1797148800,
+     "offshore": 1.04,
+     "salitre": 0.077,
+     "swan": 0.707
+    },
+    {
+     "t": 1797152400,
+     "offshore": 1.06,
+     "salitre": 0.098,
+     "swan": 0.751
+    },
+    {
+     "t": 1797156000,
+     "offshore": 1.1,
+     "salitre": 0.1,
+     "swan": 0.802
+    },
+    {
+     "t": 1797159600,
+     "offshore": 1.12,
+     "salitre": 0.097,
+     "swan": 0.854
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1.16,
+     "salitre": 0.102,
+     "swan": 0.896
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.18,
+     "salitre": 0.098,
+     "swan": 0.923
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.18,
+     "salitre": 0.098,
+     "swan": 0.933
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.2,
+     "salitre": 0.089,
+     "swan": 0.929
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.22,
+     "salitre": 0.1,
+     "swan": 0.917
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.22,
+     "salitre": 0.105,
+     "swan": 0.904
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.24,
+     "salitre": 0.113,
+     "swan": 0.894
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.24,
+     "salitre": 0.112,
+     "swan": 0.889
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.26,
+     "salitre": 0.111,
+     "swan": 0.89
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.26,
+     "salitre": 0.112,
+     "swan": 0.895
+    }
+   ],
+   "ratioSwanSalitre": 8.784
+  },
+  {
+   "nombre": "A Concha",
+   "punto": {
+    "lat": 43.723,
+    "lon": -7.8108,
+    "km": 0.6
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.92,
+     "salitre": 0.051,
+     "swan": 0.546
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.94,
+     "salitre": 0.055,
+     "swan": 0.55
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.96,
+     "salitre": 0.081,
+     "swan": 0.559
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.98,
+     "salitre": 0.104,
+     "swan": 0.575
+    },
+    {
+     "t": 1797156000,
+     "offshore": 1,
+     "salitre": 0.103,
+     "swan": 0.598
+    },
+    {
+     "t": 1797159600,
+     "offshore": 1.02,
+     "salitre": 0.11,
+     "swan": 0.623
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1.04,
+     "salitre": 0.091,
+     "swan": 0.645
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.06,
+     "salitre": 0.088,
+     "swan": 0.663
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.08,
+     "salitre": 0.088,
+     "swan": 0.674
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.1,
+     "salitre": 0.085,
+     "swan": 0.678
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.12,
+     "salitre": 0.092,
+     "swan": 0.681
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.12,
+     "salitre": 0.102,
+     "swan": 0.679
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.14,
+     "salitre": 0.119,
+     "swan": 0.672
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.14,
+     "salitre": 0.119,
+     "swan": 0.664
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.14,
+     "salitre": 0.113,
+     "swan": 0.658
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.14,
+     "salitre": 0.114,
+     "swan": 0.654
+    }
+   ],
+   "ratioSwanSalitre": 6.901
+  },
+  {
+   "nombre": "San Antón",
+   "punto": {
+    "lat": 43.726,
+    "lon": -7.8005,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.98,
+     "salitre": 0.15,
+     "swan": 0.688
+    },
+    {
+     "t": 1797145200,
+     "offshore": 1,
+     "salitre": 0.171,
+     "swan": 0.691
+    },
+    {
+     "t": 1797148800,
+     "offshore": 1.02,
+     "salitre": 0.201,
+     "swan": 0.701
+    },
+    {
+     "t": 1797152400,
+     "offshore": 1.04,
+     "salitre": 0.235,
+     "swan": 0.719
+    },
+    {
+     "t": 1797156000,
+     "offshore": 1.06,
+     "salitre": 0.234,
+     "swan": 0.745
+    },
+    {
+     "t": 1797159600,
+     "offshore": 1.1,
+     "salitre": 0.27,
+     "swan": 0.774
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1.12,
+     "salitre": 0.314,
+     "swan": 0.801
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.14,
+     "salitre": 0.308,
+     "swan": 0.823
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.16,
+     "salitre": 0.308,
+     "swan": 0.838
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.18,
+     "salitre": 0.301,
+     "swan": 0.845
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.2,
+     "salitre": 0.296,
+     "swan": 0.852
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.2,
+     "salitre": 0.303,
+     "swan": 0.853
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.22,
+     "salitre": 0.298,
+     "swan": 0.844
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.22,
+     "salitre": 0.298,
+     "swan": 0.834
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.22,
+     "salitre": 0.286,
+     "swan": 0.827
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.22,
+     "salitre": 0.286,
+     "swan": 0.821
+    }
+   ],
+   "ratioSwanSalitre": 2.871
+  },
+  {
+   "nombre": "Sarridal",
+   "punto": {
+    "lat": 43.7364,
+    "lon": -7.78,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.98,
+     "salitre": 0.323,
+     "swan": 0.779
+    },
+    {
+     "t": 1797145200,
+     "offshore": 1,
+     "salitre": 0.361,
+     "swan": 0.782
+    },
+    {
+     "t": 1797148800,
+     "offshore": 1.02,
+     "salitre": 0.393,
+     "swan": 0.79
+    },
+    {
+     "t": 1797152400,
+     "offshore": 1.04,
+     "salitre": 0.434,
+     "swan": 0.804
+    },
+    {
+     "t": 1797156000,
+     "offshore": 1.06,
+     "salitre": 0.426,
+     "swan": 0.827
+    },
+    {
+     "t": 1797159600,
+     "offshore": 1.1,
+     "salitre": 0.467,
+     "swan": 0.85
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1.12,
+     "salitre": 0.528,
+     "swan": 0.873
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.14,
+     "salitre": 0.534,
+     "swan": 0.895
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.16,
+     "salitre": 0.535,
+     "swan": 0.914
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.18,
+     "salitre": 0.54,
+     "swan": 0.935
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.2,
+     "salitre": 0.531,
+     "swan": 0.969
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.2,
+     "salitre": 0.528,
+     "swan": 0.978
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.22,
+     "salitre": 0.519,
+     "swan": 0.969
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.22,
+     "salitre": 0.519,
+     "swan": 0.958
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.22,
+     "salitre": 0.514,
+     "swan": 0.948
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.22,
+     "salitre": 0.513,
+     "swan": 0.938
+    }
+   ],
+   "ratioSwanSalitre": 1.846
+  },
+  {
+   "nombre": "Bares",
+   "punto": {
+    "lat": 43.7709,
+    "lon": -7.6721,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 1,
+     "salitre": 0,
+     "swan": 0.03
+    },
+    {
+     "t": 1797145200,
+     "offshore": 1.02,
+     "salitre": 0,
+     "swan": 0.03
+    },
+    {
+     "t": 1797148800,
+     "offshore": 1.02,
+     "salitre": 0,
+     "swan": 0.03
+    },
+    {
+     "t": 1797152400,
+     "offshore": 1.04,
+     "salitre": 0,
+     "swan": 0.032
+    },
+    {
+     "t": 1797156000,
+     "offshore": 1.06,
+     "salitre": 0,
+     "swan": 0.034
+    },
+    {
+     "t": 1797159600,
+     "offshore": 1.1,
+     "salitre": 0,
+     "swan": 0.037
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1.12,
+     "salitre": 0.007,
+     "swan": 0.039
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.14,
+     "salitre": 0.007,
+     "swan": 0.04
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.18,
+     "salitre": 0.006,
+     "swan": 0.039
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.2,
+     "salitre": 0.006,
+     "swan": 0.038
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.22,
+     "salitre": 0.006,
+     "swan": 0.036
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.24,
+     "salitre": 0.006,
+     "swan": 0.04
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.26,
+     "salitre": 0.006,
+     "swan": 0.046
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.26,
+     "salitre": 0,
+     "swan": 0.044
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.26,
+     "salitre": 0,
+     "swan": 0.04
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.26,
+     "salitre": 0,
+     "swan": 0.038
+    }
+   ],
+   "ratioSwanSalitre": null
+  },
+  {
+   "nombre": "Esteiro",
+   "punto": {
+    "lat": 43.7135,
+    "lon": -7.56,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.94,
+     "salitre": 0.092,
+     "swan": 0.579
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.96,
+     "salitre": 0.133,
+     "swan": 0.574
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.96,
+     "salitre": 0.152,
+     "swan": 0.569
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.98,
+     "salitre": 0.202,
+     "swan": 0.568
+    },
+    {
+     "t": 1797156000,
+     "offshore": 1,
+     "salitre": 0.155,
+     "swan": 0.571
+    },
+    {
+     "t": 1797159600,
+     "offshore": 1.02,
+     "salitre": 0.153,
+     "swan": 0.58
+    },
+    {
+     "t": 1797163200,
+     "offshore": 1.04,
+     "salitre": 0.186,
+     "swan": 0.593
+    },
+    {
+     "t": 1797166800,
+     "offshore": 1.06,
+     "salitre": 0.184,
+     "swan": 0.607
+    },
+    {
+     "t": 1797170400,
+     "offshore": 1.1,
+     "salitre": 0.186,
+     "swan": 0.619
+    },
+    {
+     "t": 1797174000,
+     "offshore": 1.12,
+     "salitre": 0.174,
+     "swan": 0.634
+    },
+    {
+     "t": 1797177600,
+     "offshore": 1.14,
+     "salitre": 0.166,
+     "swan": 0.656
+    },
+    {
+     "t": 1797181200,
+     "offshore": 1.14,
+     "salitre": 0.166,
+     "swan": 0.683
+    },
+    {
+     "t": 1797184800,
+     "offshore": 1.16,
+     "salitre": 0.159,
+     "swan": 0.699
+    },
+    {
+     "t": 1797188400,
+     "offshore": 1.16,
+     "salitre": 0.159,
+     "swan": 0.691
+    },
+    {
+     "t": 1797192000,
+     "offshore": 1.16,
+     "salitre": 0.15,
+     "swan": 0.672
+    },
+    {
+     "t": 1797195600,
+     "offshore": 1.16,
+     "salitre": 0.15,
+     "swan": 0.654
+    }
+   ],
+   "ratioSwanSalitre": 3.952
+  },
+  {
+   "nombre": "Peizás",
+   "punto": {
+    "lat": 43.5906,
+    "lon": -7.2766,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.64,
+     "salitre": 0.204,
+     "swan": 0.445
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.64,
+     "salitre": 0.209,
+     "swan": 0.435
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.64,
+     "salitre": 0.214,
+     "swan": 0.424
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.64,
+     "salitre": 0.225,
+     "swan": 0.413
+    },
+    {
+     "t": 1797156000,
+     "offshore": 0.64,
+     "salitre": 0.23,
+     "swan": 0.405
+    },
+    {
+     "t": 1797159600,
+     "offshore": 0.66,
+     "salitre": 0.212,
+     "swan": 0.4
+    },
+    {
+     "t": 1797163200,
+     "offshore": 0.66,
+     "salitre": 0.212,
+     "swan": 0.399
+    },
+    {
+     "t": 1797166800,
+     "offshore": 0.68,
+     "salitre": 0.239,
+     "swan": 0.402
+    },
+    {
+     "t": 1797170400,
+     "offshore": 0.7,
+     "salitre": 0.269,
+     "swan": 0.409
+    },
+    {
+     "t": 1797174000,
+     "offshore": 0.72,
+     "salitre": 0.303,
+     "swan": 0.417
+    },
+    {
+     "t": 1797177600,
+     "offshore": 0.72,
+     "salitre": 0.3,
+     "swan": 0.424
+    },
+    {
+     "t": 1797181200,
+     "offshore": 0.72,
+     "salitre": 0.278,
+     "swan": 0.431
+    },
+    {
+     "t": 1797184800,
+     "offshore": 0.72,
+     "salitre": 0.263,
+     "swan": 0.435
+    },
+    {
+     "t": 1797188400,
+     "offshore": 0.72,
+     "salitre": 0.25,
+     "swan": 0.439
+    },
+    {
+     "t": 1797192000,
+     "offshore": 0.72,
+     "salitre": 0.228,
+     "swan": 0.446
+    },
+    {
+     "t": 1797195600,
+     "offshore": 0.72,
+     "salitre": 0.219,
+     "swan": 0.446
+    }
+   ],
+   "ratioSwanSalitre": 1.836
+  },
+  {
+   "nombre": "Rapadoira",
+   "punto": {
+    "lat": 43.5751,
+    "lon": -7.2451,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.64,
+     "salitre": 0.214,
+     "swan": 0.474
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.64,
+     "salitre": 0.216,
+     "swan": 0.464
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.64,
+     "salitre": 0.219,
+     "swan": 0.453
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.64,
+     "salitre": 0.227,
+     "swan": 0.443
+    },
+    {
+     "t": 1797156000,
+     "offshore": 0.64,
+     "salitre": 0.206,
+     "swan": 0.434
+    },
+    {
+     "t": 1797159600,
+     "offshore": 0.66,
+     "salitre": 0.208,
+     "swan": 0.428
+    },
+    {
+     "t": 1797163200,
+     "offshore": 0.66,
+     "salitre": 0.216,
+     "swan": 0.422
+    },
+    {
+     "t": 1797166800,
+     "offshore": 0.68,
+     "salitre": 0.22,
+     "swan": 0.417
+    },
+    {
+     "t": 1797170400,
+     "offshore": 0.7,
+     "salitre": 0.228,
+     "swan": 0.414
+    },
+    {
+     "t": 1797174000,
+     "offshore": 0.72,
+     "salitre": 0.224,
+     "swan": 0.415
+    },
+    {
+     "t": 1797177600,
+     "offshore": 0.72,
+     "salitre": 0.217,
+     "swan": 0.419
+    },
+    {
+     "t": 1797181200,
+     "offshore": 0.72,
+     "salitre": 0.207,
+     "swan": 0.424
+    },
+    {
+     "t": 1797184800,
+     "offshore": 0.72,
+     "salitre": 0.206,
+     "swan": 0.428
+    },
+    {
+     "t": 1797188400,
+     "offshore": 0.72,
+     "salitre": 0.203,
+     "swan": 0.432
+    },
+    {
+     "t": 1797192000,
+     "offshore": 0.72,
+     "salitre": 0.194,
+     "swan": 0.438
+    },
+    {
+     "t": 1797195600,
+     "offshore": 0.72,
+     "salitre": 0.191,
+     "swan": 0.446
+    }
+   ],
+   "ratioSwanSalitre": 2.068
+  },
+  {
+   "nombre": "San Cosme",
+   "punto": {
+    "lat": 43.5704,
+    "lon": -7.2411,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.64,
+     "salitre": 0.193,
+     "swan": 0.474
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.64,
+     "salitre": 0.195,
+     "swan": 0.464
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.64,
+     "salitre": 0.197,
+     "swan": 0.453
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.64,
+     "salitre": 0.205,
+     "swan": 0.443
+    },
+    {
+     "t": 1797156000,
+     "offshore": 0.64,
+     "salitre": 0.183,
+     "swan": 0.434
+    },
+    {
+     "t": 1797159600,
+     "offshore": 0.66,
+     "salitre": 0.181,
+     "swan": 0.428
+    },
+    {
+     "t": 1797163200,
+     "offshore": 0.66,
+     "salitre": 0.195,
+     "swan": 0.422
+    },
+    {
+     "t": 1797166800,
+     "offshore": 0.68,
+     "salitre": 0.211,
+     "swan": 0.417
+    },
+    {
+     "t": 1797170400,
+     "offshore": 0.7,
+     "salitre": 0.223,
+     "swan": 0.414
+    },
+    {
+     "t": 1797174000,
+     "offshore": 0.72,
+     "salitre": 0.22,
+     "swan": 0.415
+    },
+    {
+     "t": 1797177600,
+     "offshore": 0.72,
+     "salitre": 0.214,
+     "swan": 0.419
+    },
+    {
+     "t": 1797181200,
+     "offshore": 0.72,
+     "salitre": 0.205,
+     "swan": 0.424
+    },
+    {
+     "t": 1797184800,
+     "offshore": 0.72,
+     "salitre": 0.201,
+     "swan": 0.428
+    },
+    {
+     "t": 1797188400,
+     "offshore": 0.72,
+     "salitre": 0.194,
+     "swan": 0.432
+    },
+    {
+     "t": 1797192000,
+     "offshore": 0.72,
+     "salitre": 0.183,
+     "swan": 0.438
+    },
+    {
+     "t": 1797195600,
+     "offshore": 0.72,
+     "salitre": 0.178,
+     "swan": 0.446
+    }
+   ],
+   "ratioSwanSalitre": 2.227
+  },
+  {
+   "nombre": "Reinante",
+   "punto": {
+    "lat": 43.5596,
+    "lon": -7.1756,
+    "km": 0.3
+   },
+   "pares": [
+    {
+     "t": 1797141600,
+     "offshore": 0.64,
+     "salitre": 0.29,
+     "swan": 0.595
+    },
+    {
+     "t": 1797145200,
+     "offshore": 0.64,
+     "salitre": 0.288,
+     "swan": 0.583
+    },
+    {
+     "t": 1797148800,
+     "offshore": 0.64,
+     "salitre": 0.289,
+     "swan": 0.575
+    },
+    {
+     "t": 1797152400,
+     "offshore": 0.64,
+     "salitre": 0.299,
+     "swan": 0.569
+    },
+    {
+     "t": 1797156000,
+     "offshore": 0.64,
+     "salitre": 0.278,
+     "swan": 0.565
+    },
+    {
+     "t": 1797159600,
+     "offshore": 0.66,
+     "salitre": 0.279,
+     "swan": 0.564
+    },
+    {
+     "t": 1797163200,
+     "offshore": 0.66,
+     "salitre": 0.27,
+     "swan": 0.562
+    },
+    {
+     "t": 1797166800,
+     "offshore": 0.68,
+     "salitre": 0.274,
+     "swan": 0.558
+    },
+    {
+     "t": 1797170400,
+     "offshore": 0.7,
+     "salitre": 0.276,
+     "swan": 0.554
+    },
+    {
+     "t": 1797174000,
+     "offshore": 0.72,
+     "salitre": 0.291,
+     "swan": 0.552
+    },
+    {
+     "t": 1797177600,
+     "offshore": 0.72,
+     "salitre": 0.289,
+     "swan": 0.553
+    },
+    {
+     "t": 1797181200,
+     "offshore": 0.72,
+     "salitre": 0.284,
+     "swan": 0.556
+    },
+    {
+     "t": 1797184800,
+     "offshore": 0.72,
+     "salitre": 0.284,
+     "swan": 0.562
+    },
+    {
+     "t": 1797188400,
+     "offshore": 0.72,
+     "salitre": 0.279,
+     "swan": 0.567
+    },
+    {
+     "t": 1797192000,
+     "offshore": 0.72,
+     "salitre": 0.25,
+     "swan": 0.573
+    },
+    {
+     "t": 1797195600,
+     "offshore": 0.72,
+     "salitre": 0.246,
+     "swan": 0.585
+    }
+   ],
+   "ratioSwanSalitre": 2.024
+  }
+ ]
+}
