@@ -1,0 +1,346 @@
+{
+ "url": "https://www.surf-forecast.com/breaks/Playade-Patos/forecasts/latest",
+ "descargado_utc": "2026-12-31T14:38:52.708Z",
+ "filas": [
+  {
+   "fecha_texto": "Thursday 31 10 AM",
+   "trenes": [
+    {
+     "altura": 4.5,
+     "periodo": 15,
+     "letras": "NW",
+     "angulo": 133,
+     "energia": 8924
+    }
+   ],
+   "energia_total": 8924
+  },
+  {
+   "fecha_texto": "Thursday 31  1 PM",
+   "trenes": [
+    {
+     "altura": 4.5,
+     "periodo": 15,
+     "letras": "NW",
+     "angulo": 128,
+     "energia": 8621
+    }
+   ],
+   "energia_total": 8621
+  },
+  {
+   "fecha_texto": "Thursday 31  4 PM",
+   "trenes": [
+    {
+     "altura": 4.5,
+     "periodo": 15,
+     "letras": "NW",
+     "angulo": 127,
+     "energia": 8612
+    }
+   ],
+   "energia_total": 8612
+  },
+  {
+   "fecha_texto": "Thursday 31  7 PM",
+   "trenes": [
+    {
+     "altura": 4,
+     "periodo": 15,
+     "letras": "NW",
+     "angulo": 126,
+     "energia": 8282
+    }
+   ],
+   "energia_total": 8282
+  },
+  {
+   "fecha_texto": "Thursday 31 10 PM",
+   "trenes": [
+    {
+     "altura": 4,
+     "periodo": 15,
+     "letras": "NW",
+     "angulo": 125,
+     "energia": 7138
+    }
+   ],
+   "energia_total": 7138
+  },
+  {
+   "fecha_texto": "Friday  1  1 AM",
+   "trenes": [
+    {
+     "altura": 3.5,
+     "periodo": 15,
+     "letras": "NW",
+     "angulo": 124,
+     "energia": 5860
+    }
+   ],
+   "energia_total": 5860
+  },
+  {
+   "fecha_texto": "Friday  1  4 AM",
+   "trenes": [
+    {
+     "altura": 3.5,
+     "periodo": 14,
+     "letras": "NW",
+     "angulo": 125,
+     "energia": 5046
+    }
+   ],
+   "energia_total": 5046
+  },
+  {
+   "fecha_texto": "Friday  1  7 AM",
+   "trenes": [
+    {
+     "altura": 3.5,
+     "periodo": 14,
+     "letras": "NW",
+     "angulo": 124,
+     "energia": 4527
+    }
+   ],
+   "energia_total": 4527
+  },
+  {
+   "fecha_texto": "Friday  1 10 AM",
+   "trenes": [
+    {
+     "altura": 3.5,
+     "periodo": 14,
+     "letras": "WNW",
+     "angulo": 121,
+     "energia": 4124
+    }
+   ],
+   "energia_total": 4124
+  },
+  {
+   "fecha_texto": "Friday  1  1 PM",
+   "trenes": [
+    {
+     "altura": 3.5,
+     "periodo": 13,
+     "letras": "WNW",
+     "angulo": 121,
+     "energia": 3722
+    },
+    {
+     "altura": 0.2,
+     "periodo": 10,
+     "letras": "WSW",
+     "angulo": 63,
+     "energia": 10
+    }
+   ],
+   "energia_total": 3732
+  },
+  {
+   "fecha_texto": "Friday  1  4 PM",
+   "trenes": [
+    {
+     "altura": 3.5,
+     "periodo": 13,
+     "letras": "WNW",
+     "angulo": 119,
+     "energia": 4142
+    }
+   ],
+   "energia_total": 4142
+  },
+  {
+   "fecha_texto": "Friday  1  7 PM",
+   "trenes": [
+    {
+     "altura": 4,
+     "periodo": 13,
+     "letras": "WNW",
+     "angulo": 119,
+     "energia": 4611
+    }
+   ],
+   "energia_total": 4611
+  },
+  {
+   "fecha_texto": "Friday  1 10 PM",
+   "trenes": [
+    {
+     "altura": 4,
+     "periodo": 13,
+     "letras": "WNW",
+     "angulo": 117,
+     "energia": 5451
+    }
+   ],
+   "energia_total": 5451
+  },
+  {
+   "fecha_texto": "Saturday  2  1 AM",
+   "trenes": [
+    {
+     "altura": 4.5,
+     "periodo": 13,
+     "letras": "WNW",
+     "angulo": 121,
+     "energia": 6741
+    }
+   ],
+   "energia_total": 6741
+  },
+  {
+   "fecha_texto": "Saturday  2  4 AM",
+   "trenes": [
+    {
+     "altura": 5,
+     "periodo": 13,
+     "letras": "WNW",
+     "angulo": 112,
+     "energia": 8025
+    }
+   ],
+   "energia_total": 8025
+  },
+  {
+   "fecha_texto": "Saturday  2  7 AM",
+   "trenes": [
+    {
+     "altura": 5,
+     "periodo": 13,
+     "letras": "WNW",
+     "angulo": 111,
+     "energia": 8523
+    }
+   ],
+   "energia_total": 8523
+  },
+  {
+   "fecha_texto": "Saturday  2 10 AM",
+   "trenes": [
+    {
+     "altura": 5,
+     "periodo": 13,
+     "letras": "WNW",
+     "angulo": 112,
+     "energia": 7784
+    }
+   ],
+   "energia_total": 7784
+  },
+  {
+   "fecha_texto": "Saturday  2  1 PM",
+   "trenes": [
+    {
+     "altura": 4.5,
+     "periodo": 13,
+     "letras": "WNW",
+     "angulo": 113,
+     "energia": 6329
+    }
+   ],
+   "energia_total": 6329
+  },
+  {
+   "fecha_texto": "Saturday  2  4 PM",
+   "trenes": [
+    {
+     "altura": 4,
+     "periodo": 12,
+     "letras": "WNW",
+     "angulo": 113,
+     "energia": 4512
+    }
+   ],
+   "energia_total": 4512
+  },
+  {
+   "fecha_texto": "Saturday  2  7 PM",
+   "trenes": [
+    {
+     "altura": 3.5,
+     "periodo": 12,
+     "letras": "WNW",
+     "angulo": 112,
+     "energia": 3552
+    }
+   ],
+   "energia_total": 3552
+  },
+  {
+   "fecha_texto": "Saturday  2 10 PM",
+   "trenes": [
+    {
+     "altura": 3,
+     "periodo": 12,
+     "letras": "WNW",
+     "angulo": 112,
+     "energia": 2850
+    }
+   ],
+   "energia_total": 2850
+  },
+  {
+   "fecha_texto": "Sunday  3  1 AM",
+   "trenes": [
+    {
+     "altura": 3,
+     "periodo": 12,
+     "letras": "WNW",
+     "angulo": 110,
+     "energia": 2187
+    },
+    {
+     "altura": 0.6,
+     "periodo": 15,
+     "letras": "W",
+     "angulo": 99,
+     "energia": 155
+    }
+   ],
+   "energia_total": 2342
+  },
+  {
+   "fecha_texto": "Sunday  3  4 AM",
+   "trenes": [
+    {
+     "altura": 2.5,
+     "periodo": 11,
+     "letras": "WNW",
+     "angulo": 110,
+     "energia": 1736
+    },
+    {
+     "altura": 0.5,
+     "periodo": 15,
+     "letras": "W",
+     "angulo": 101,
+     "energia": 110
+    }
+   ],
+   "energia_total": 1846
+  },
+  {
+   "fecha_texto": "Sunday  3  7 AM",
+   "trenes": [
+    {
+     "altura": 2.4,
+     "periodo": 11,
+     "letras": "WNW",
+     "angulo": 109,
+     "energia": 1407
+    },
+    {
+     "altura": 0.3,
+     "periodo": 15,
+     "letras": "W",
+     "angulo": 90,
+     "energia": 38
+    }
+   ],
+   "energia_total": 1445
+  }
+ ]
+}
